@@ -33,6 +33,7 @@ SOURCES = [
     "scripts/internal/caravan/movegoods.lua",
     "scripts/internal/caravan/tradeagreement.lua",
     "scripts/internal/caravan/common.lua",
+    "scripts/internal/notify/notifications.lua",
 ]
 
 # 訳さないもの（命令の名前、キーの名前、記号だけ）

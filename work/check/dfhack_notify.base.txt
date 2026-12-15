@@ -1,0 +1,48 @@
+Prevents the game from re-pausing right after the first unpause when "pause on load" is enabled.	「読み込み時に一時停止」が有効なとき、最初に一時停止を解除した直後にまた停止するのを防ぎます。
+Notifies when an invasion is stuck off the map, blocking migrants and caravans.	侵攻がマップ外で動けなくなり、移民やキャラバンが来なくなっているときに知らせます。
+stuck invasion blocking arrivals	侵攻が滞留し到着を妨げています
+%d stuck invasions blocking arrivals	%d件の侵攻が滞留し到着を妨げています
+Stuck invasion blocking arrivals	侵攻が滞留し到着を妨げています
+An invasion is stuck: all of its remaining units are trapped off	侵攻が滞留しています。残っているユニットがすべてマップの外に
+the edge of the map and cannot enter or leave. Since the invasion	閉じ込められ、出入りできなくなっています。侵攻が終わらないため、
+cannot end, the game keeps deferring migrant waves, caravans, and	ゲームは移民・キャラバン・外交官の到着を先送りし続け、
+diplomats, and your fort will stop receiving them.	要塞にそれらが来なくなります。
+Running fix/retrieve-units retrieves units that are stuck off the	fix/retrieve-units を実行すると、マップ外で動けないユニットを
+map so that the invasion can be fought and resolved.	呼び戻し、侵攻を戦って終わらせられるようになります。
+Would you like to run fix/retrieve-units now?	いま fix/retrieve-units を実行しますか？
+Reports missing nemesis records, indicating savegame corruption.	nemesis 記録の欠落（セーブデータの破損の兆候）を報告します。
+Notifies when a squad is stuck on the world map.	分隊が世界地図上で動けなくなっているときに知らせます。
+Notifies when there are no squads set up for training	訓練用の分隊が設定されていないときに知らせます
+Notifies when traders are ready to trade at the depot.	商人が交易所で取引の準備を終えたときに知らせます。
+Notifies when a production mandate is within 1 month of expiring.	生産命令の期限が残り1か月を切ったときに知らせます。
+Notifies when you have agreed to build (but have not yet built) a guildhall or temple.	ギルドホールや寺院の建設に同意したまま、まだ建てていないときに知らせます。
+Describes the status of the current moody dwarf: gathering materials, working, or stuck	憑かれたドワーフの状態（材料を集めている・作業中・行き詰まり）を表示します
+Reports units that are dangerously hungry, thirsty, or drowsy.	空腹・渇き・眠気が危険な域に達しているユニットを報告します。
+Notifies when there are agitated animals on the map.	マップ上に気の立った動物がいるときに知らせます。
+Notifies when there are active invaders on the map.	マップ上に活動中の侵略者がいるときに知らせます。
+Notifies when there are non-invader hostiles (e.g. megabeasts) on the map.	マップ上に侵略者以外の敵（巨獣など）がいるときに知らせます。
+Notifies when thieving or mischievous creatures are on the map.	盗みや悪さをする生物がマップ上にいるときに知らせます。
+Notifies when units are stranded from the main group.	本隊から取り残されたユニットがいるときに知らせます。
+Gives a summary of visible wildlife on the map.	マップ上で見えている野生生物をまとめて表示します。
+Shows number of injured citizens and a warning if there is no functional hospital.	負傷した市民の数と、使える病院が無い場合の警告を表示します。
+Warns when job postings stay unclaimed for more than a day while labormanager (or monitor mode) is active.	labormanager（または monitor モード）が動いているとき、仕事の募集が1日以上引き受けられないままなら警告します。
+Shows a suffocation bar when you are drowning or breathless.	溺れているときや息ができないときに、窒息の度合いを表示します。
+Shows a bleeding bar when you are losing blood.	出血しているときに、失血の度合いを表示します。
+Last save:	最後のセーブ:
+autotraining: no squads selected	autotraining: 分隊が選ばれていません
+moody dwarf can't find needed workshop!	憑かれたドワーフが必要な工房を見つけられません！
+moody dwarf can't find needed item!	憑かれたドワーフが必要な品物を見つけられません！
+nemesis vector not sorted	nemesis の並びが整っていません
+This save game may be corrupt.	このセーブデータは壊れている可能性があります。
+This save game contains units which are missing	このセーブデータには、割り当てられた nemesis 記録が
+their assigned nemesis records.	欠けているユニットが含まれています。
+Missing nemesis records have been known to cause	nemesis 記録の欠落は、セーブ時や要塞の引退時に
+crashes during game save and when retiring forts.	クラッシュを起こすことが知られています。
+Units with missing nemesis records will	nemesis 記録が欠けたユニットは、次の場合に
+permanently disappear	完全に消えます
+if they leave the map or	マップから離れたとき、または
+if the fort is retired.	要塞を引退させたときです。
+These units on the map are missing their nemesis records:	マップ上の次のユニットは nemesis 記録が欠けています:
+No units on the map are missing their nemesis records.	マップ上に nemesis 記録が欠けたユニットはありません。
+Choose filters	絞り込みを選ぶ
+Select by value	価値で選ぶ

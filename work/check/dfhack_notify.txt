@@ -1,0 +1,48 @@
+Prevents the game from re-pausing right after the first unpause when "pause on load" is enabled.
+Notifies when an invasion is stuck off the map, blocking migrants and caravans.
+stuck invasion blocking arrivals
+%d stuck invasions blocking arrivals
+Stuck invasion blocking arrivals
+An invasion is stuck: all of its remaining units are trapped off
+the edge of the map and cannot enter or leave. Since the invasion
+cannot end, the game keeps deferring migrant waves, caravans, and
+diplomats, and your fort will stop receiving them.
+Running fix/retrieve-units retrieves units that are stuck off the
+map so that the invasion can be fought and resolved.
+Would you like to run fix/retrieve-units now?
+Reports missing nemesis records, indicating savegame corruption.
+Notifies when a squad is stuck on the world map.
+Notifies when there are no squads set up for training
+Notifies when traders are ready to trade at the depot.
+Notifies when a production mandate is within 1 month of expiring.
+Notifies when you have agreed to build (but have not yet built) a guildhall or temple.
+Describes the status of the current moody dwarf: gathering materials, working, or stuck
+Reports units that are dangerously hungry, thirsty, or drowsy.
+Notifies when there are agitated animals on the map.
+Notifies when there are active invaders on the map.
+Notifies when there are non-invader hostiles (e.g. megabeasts) on the map.
+Notifies when thieving or mischievous creatures are on the map.
+Notifies when units are stranded from the main group.
+Gives a summary of visible wildlife on the map.
+Shows number of injured citizens and a warning if there is no functional hospital.
+Warns when job postings stay unclaimed for more than a day while labormanager (or monitor mode) is active.
+Shows a suffocation bar when you are drowning or breathless.
+Shows a bleeding bar when you are losing blood.
+Last save:
+autotraining: no squads selected
+moody dwarf can't find needed workshop!
+moody dwarf can't find needed item!
+nemesis vector not sorted
+This save game may be corrupt.
+This save game contains units which are missing
+their assigned nemesis records.
+Missing nemesis records have been known to cause
+crashes during game save and when retiring forts.
+Units with missing nemesis records will
+permanently disappear
+if they leave the map or
+if the fort is retired.
+These units on the map are missing their nemesis records:
+No units on the map are missing their nemesis records.
+Choose filters
+Select by value
