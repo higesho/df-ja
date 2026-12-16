@@ -60,6 +60,13 @@ pub fn hook(args: TokenStream, input: TokenStream) -> TokenStream {
       .map(|arg| arg.split(":").collect::<Vec<&str>>()[1])
       .collect::<Vec<&str>>()
       .join(",");
+    // 引数の名前だけを並べたもの。割り込みの中で落ちたときに、元の関数へそのまま渡す
+    let args_named = quote!(#inputs)
+      .to_string()
+      .split(",")
+      .map(|arg| arg.split(":").collect::<Vec<&str>>()[0].trim().to_string())
+      .collect::<Vec<String>>()
+      .join(",");
 
     let mut attach = quote!(
       pub unsafe fn #attach_ident() -> Result<()> {
@@ -113,9 +120,20 @@ pub fn hook(args: TokenStream, input: TokenStream) -> TokenStream {
       .to_string();
     }
 
+    // 割り込みはゲーム（C++）から呼ばれるので、ここで慌てて止まる（panic）と
+    // そのままゲームごと落ちる。捕まえて、元の関数に任せて先へ進める
     let result = quote!(
       static_detour! { static #handle_ident: unsafe #abi fn() #output; }
-      #vis #unsafety #constness fn #ident(#inputs) #output #block
+      #vis #unsafety #constness fn #ident(#inputs) #output {
+        match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| #block)) {
+          Ok(value) => value,
+          Err(_) => {
+            crate::utils::report_hook_panic(stringify!(#ident));
+            let _ = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| unsafe { original!(__HOOK_ARGS__) }));
+            Default::default()
+          }
+        }
+      }
     );
 
     return format!(
@@ -123,6 +141,7 @@ pub fn hook(args: TokenStream, input: TokenStream) -> TokenStream {
       attach.to_string(),
       result
         .to_string()
+        .replace("__HOOK_ARGS__", args_named.as_str())
         .replace("original!", format!("handle_{}.call", ident.to_string()).as_str())
         .replace("fn()", format!("fn({})", inputs_unnamed).as_str())
     )

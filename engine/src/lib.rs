@@ -27,6 +27,7 @@ use crate::config::CONFIG;
 #[no_mangle]
 extern "C" fn attach() {
   std::env::set_var("RUST_BACKTRACE", "1");
+  utils::install_panic_logger();
 
   log::info!("dfint-ja バージョン: {}", CONFIG.version);
   log::info!("dfint-ja プラットフォーム: {}", *offsets::PLATFORM);

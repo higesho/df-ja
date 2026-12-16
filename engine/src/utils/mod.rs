@@ -15,3 +15,6 @@ pub use dialog::*;
 
 mod backtrace;
 pub use backtrace::*;
+
+mod panic_report;
+pub use panic_report::*;

@@ -1,0 +1,20 @@
+≡copper axe≡	≡銅の斧≡
+*≡copper axe≡*	*≡銅の斧≡*
+‼copper axe‼	‼銅の斧‼
+XcopperX	X銅X
+‼XcopperX	‼XcopperX
+XcopperX‼	XcopperX‼
+‼Xcopper axeX	‼Xcopper axeX
+≡x	≡x
+x≡	x≡
+‼x	‼x
+(copper axe)	(銅の斧)
+{copper axe}	{銅の斧}
+«copper axe»	«銅の斧»
+◄copper axe►	◄銅の斧►
+$copper axe$	$銅の斧$
+‼X≡copper axe≡X‼	‼X≡銅の斧≡X‼
+*≡«copper axe»≡*	*≡«銅の斧»≡*
+‼(XcopperX)	‼(XcopperX)
+≡(copper axe	≡(copper axe
+copper axe)≡	copper axe)≡
