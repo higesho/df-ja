@@ -210,7 +210,7 @@ dependencies = [
 
 [[package]]
 name = "dfint_hook"
-version = "0.1.23"
+version = "0.1.24"
 dependencies = [
  "aho-corasick",
  "anyhow",
