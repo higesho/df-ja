@@ -1,7 +1,7 @@
 # dfint-ja の仕組みとバージョンアップへの追随手順
 
 この文書は、日本語化がどう動いているか、ゲームが更新されたときに何を確かめて何を作り直すかの記録です。
-記載のアドレスや値は **53.17（Steam, Windows）** のものです。
+記載のアドレスや値は **53.18（Steam, Windows）** のものです（「53.17 の」と断ってあるものは当時の値）。
 
 ## 1. 全体像
 
@@ -27,7 +27,7 @@ Dwarf Fortress.exe ──(起動時に読み込む)── dfhooks.dll（engine/ 
 | ADDST / ADDST_FLAG / TOP_ADDST | 1つの文字列を画面に書く（通常の画面 / 上に重なる画面） | `hooks.rs` → 翻訳して自前のフォントで描き、ゲームには同じ幅の空白を渡す |
 | DRAW_NINESLICE / DRAW_HORIZONTAL_NINESLICE | 枠の描画 | 枠の下に文字を描かないための記録 |
 | GPS_ALLOCATE / UPDATE_ALL / UPDATE_TILE | 画面サイズの変更・描画の確定 | 自前の文字をまとめて描画 |
-| MARKUP_PROCESS_STRING | 長い文章を「マークアップ文章」（単語の配列）に変換する（53.17 では RVA 0xd69ba0） | `paragraph.rs` → 訳文に差し替えてから変換させる |
+| MARKUP_PROCESS_STRING | 長い文章を「マークアップ文章」（単語の配列）に変換する（53.18 では RVA 0xd6d040） | `paragraph.rs` → 訳文に差し替えてから変換させる |
 | MARKUP_FORMAT | マークアップ文章を幅に合わせて並べる（RVA 0xd69970） | `paragraph.rs` → 日本語の字幅で並べ直す |
 | ADDCOLOREDST | `graphicst::addcoloredst(str, colorstr)`。1文字ごとに色を変えて描く（RVA 0xaf3230）。ユニット画面の思考・性格の行（"He felt fondness talking with a friend."）はこれで1文ずつ描かれる | `hooks.rs` → 文全体を訳して描く。英文で地の色と違う色の語（感情の語など）は、辞書の訳が訳文にあれば同じ色にする |
 | WRAP_LINES | 文字列を幅で折り返して `std::string*` の vector に行を追加する（RVA 0x900dc0、引数 out, src, 幅）。1226 か所から呼ばれる。ユニット画面の台詞などは毎フレームこれで折り返してから1行ずつ addst で描く | `wrap.rs` → 訳文を日本語の字幅で折り返し、ゲームには「行ごとに1語になる仮の文字列（0xFF の並び）」を渡して同じ数の行を作らせる。作られた行の string を記録し、addst / addcoloredst で日本語に差し替える |
@@ -166,7 +166,7 @@ Dwarf Fortress.exe ──(起動時に読み込む)── dfhooks.dll（engine/ 
 ゲームは英文を「書き出し（prefix）＋本体（core）＋後ろの句（suffix）」の部品を**コードでつなげて**作る。
 例: `"In 125, "` ＋ `"{名前} struck down {名前}"` ＋ `" in {場所}."`
 
-- `sentence-templates.csv`（group, kind, text, translation）。group は部品を作る関数（53.17 の RVA）。同じ group の部品だけを組み合わせる
+- `sentence-templates.csv`（group, kind, text, translation）。group は部品を作る関数の RVA を取り出したときの値。**実行時には RVA として解決せず、ただの文字列 ID として「同じ group の部品だけを組み合わせる」区切りに使うだけ**（`sentence.rs`）。だからゲームが更新されて関数の位置が変わっても、文テンプレートは作り直さなくてよい
 - 照合: 本体の英語の固定部分で候補を絞り（Aho-Corasick）、`書き出し＋本体＋後ろの句` を1つの正規表現で照合。差し込み同士が隣り合う組み合わせは区切りが決まらないので使わない
 - 日本語 = 書き出しの訳 ＋ 本体の訳（`{REST}` の位置に後ろの句の訳）＋ 句点。本体の訳が `{REST}` の前に記号を持つ（`流れは変わったか？{REST}`）ときは、句点を付ける前に末尾の記号を外す（「？？」「！！」になっていた）
 - 差し込まれた語句は、さらにテンプレート・辞書で訳せれば訳す（冠詞 a/an/the を外して引く）。人名・地名はそのまま
@@ -242,11 +242,52 @@ Dwarf Fortress.exe ──(起動時に読み込む)── dfhooks.dll（engine/ 
 
 ### 5.4 呼び出し元に依存するデータ
 
-`no-translate-callers.txt` と `context-dictionary.csv` は RVA が変わるので、ゲームを Debug ログで遊んで作り直す。
+`no-translate-callers.txt` と `context-dictionary.csv` の `^xxxx` は RVA なので、版が変わると全部ずれる。
+**実機で遊んでログを取る前に、`tools/re/callers_move.py` で静的に移せる。** 53.17→53.18 では 40 件中 40 件がこれで決まった。
+
+前提: これらの値は「ADDST / ADDST_FLAG / TOP_ADDST / ADDCOLOREDST を呼ぶ call 命令の直後の RVA」。
+新しい exe でその候補を全部出し（53.18 では 6,539 箇所 / 115 関数）、旧の値と突き合わせる。
+`callers_move.py` の `TARGETS` に、`data/offsets.txt` のパターンで見つけた 4 つの RVA を書いてから使う。
+
+突き合わせは次の 3 つを組み合わせる。1 つでも当たれば確定扱いにしてよい。
+
+1. **相対間隔の指紋**（いちばん強い）。同じ画面の呼び出し元どうしの間隔は、関数の中身が変わらないかぎり保たれる。
+   ```
+   python tools/re/callers_move.py match "../Dwarf Fortress.exe" b1823e,b18274,b182aa,...
+   ```
+   N/S/E/W を描く 16 連続（0x36 刻み）やチュートリアルの 3 連続は、候補がただ 1 つに決まった。
+2. **直前で lea している文字列**。`context-dictionary.csv` の text がそのまま exe のリテラルなら、それで確かめられる。
+   ```
+   python tools/re/callers_move.py probe "../Dwarf Fortress.exe" 897186,1078fd7
+     0x897186  関数 0x894720  ADDST
+           [-0x23]'Impossible'  ...
+   ```
+   攻撃の画面の短い語（Impossible / Tricky / Easier / VVSlow / V Slow / square）、技能の Crucial / Not、`" to "` はこれで決まった。
+   命令の長さが変わって 1 バイトずれることがある（'Normal' は +0x29f0 ではなく +0x29f1 だった）ので、`match` の結果を鵜呑みにせず文字列で確かめる。
+3. **領域ごとのずれ幅**。既知の関数 RVA（`tools/re/version.json` と `data/offsets.txt` のパターン）から求め、候補を絞る窓にする。
+   53.17→53.18 の実績:
+
+   | 旧 RVA の範囲 | ずれ | 根拠 |
+   |---|---|---|
+   | 〜0xeb | -0x70 | std::string の new/set/append（69780→69710 ほか） |
+   | 0x1e〜0x23 | +0x50 | チュートリアル 3 連続、`" to "` 2 件の間隔一致 |
+   | 0x26 | +0x1d0 | タイトル画面（実機ログ） |
+   | 0x39 | +0x4a0 | `"work orders."`（^39ed4f → ^39f1ef、実機ログ） |
+   | 0x3c → 0x3d | +0xc50 | `"Cat"`（^3cfa41 → ^3d0691、実機ログ） |
+   | 0x88〜0x89 | +0x29f0 | 攻撃の画面の語 |
+   | 0x90 | +0x2970 | wrap_lines |
+   | 0xaf / 0xb1 | +0x3070 / +0x3090 | addcoloredst / N・S・E・W |
+   | 0xd6〜0x107 | +0x34a0 | markup_format、`'Not'` |
+
+   おおむね増えていくが単調ではない（0x89→0x90 で 0x80 戻る）。窓は広めに取る。
+
+決まらなかったものは、**旧の値をそのまま残しても新しい exe では描画の呼び出し箇所に当たらない**（`list` で確かめられる）ので、効かないだけで害はない。
+実機で Debug ログを取れるようになってから、`missing translation` の次の行の先頭（`^xxxx`）で埋める。
+LOG_LEVEL:Trace にすると訳せた文字列の呼び出し元も出る。
 
 - 「文章を単語ごとに描く」呼び出し元はエンジンが自動で判定する（ログに「検出」と出る）。一覧は無くても動く
-- 攻撃の画面の短い語（Tricky / Slow / square など）は、文字列を読む lea 命令の位置を実行ファイルから探して「+ 0x23」を呼び出し元にした（3.1 の冒険者モードの項）。同じ方法で探し直す
-- 呼び出し元ごとの訳し分け（並べ替えの見出し "Cat" → 分類 など）は、ログの `found translation` / `missing translation` の下の行の先頭（`^xxxx`）を見て書き直す（LOG_LEVEL:Trace にすると訳せた文字列の呼び出し元も出る）
+- 関数そのものが何の画面かを確かめたいときは `python tools/re/callers_move.py func <exe> <関数rva>`。
+  交易画面なら `'Select a merchant group to trade with:'` のような文字列が出る
 - 中央寄せの見出し（`^xxxx center`）も呼び出し元ごとなので、同じ方法で探し直す（下の「中央寄せ」を参照）
 
 ### 5.5 文テンプレートの取り出し直し

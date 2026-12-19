@@ -1,7 +1,7 @@
 dfint-ja — Dwarf Fortress 日本語化MOD
 ======================================
 
-Steam 版 Dwarf Fortress（Premium・Windows・バージョン 53.17）の画面表示を
+Steam 版 Dwarf Fortress（Premium・Windows・バージョン 53.18）の画面表示を
 日本語にします。
 
 

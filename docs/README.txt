@@ -2,7 +2,7 @@ Dwarf Fortress - Japanese localization (dfint-ja)
 =================================================
 
 An unofficial, fan-made Japanese localization for the Steam release of
-Dwarf Fortress (Premium, Windows, version 53.17).
+Dwarf Fortress (Premium, Windows, version 53.18).
 
 Site:    https://higesho.github.io/df-ja/   (Japanese)
 Source:  https://github.com/higesho/df-ja

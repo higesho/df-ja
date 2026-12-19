@@ -14,7 +14,7 @@
 
 | もの | 用途 |
 |---|---|
-| Dwarf Fortress（Steam版・Windows・53.17） | 原文の取り出しと動作確認 |
+| Dwarf Fortress（Steam版・Windows・53.18） | 原文の取り出しと動作確認 |
 | Rust（rustup。`engine/rust-toolchain.toml` で版が決まる） | エンジンのビルド |
 | Visual Studio の C++ ビルドツール（MSVC） | 同上 |
 | Python 3.10 以上 | 辞書を組み立てるスクリプト |

@@ -3,7 +3,7 @@
 *[日本語](README.ja.md)*
 
 An unofficial, fan-made Japanese localization for Dwarf Fortress.
-It targets the Steam release (Premium / Windows / **53.17**) and is not affiliated with the developer or publisher.
+It targets the Steam release (Premium / Windows / **53.18**) and is not affiliated with the developer or publisher.
 
 - Site: https://higesho.github.io/df-ja/ (Japanese)
 - Download: [DwarfFortress_JP.zip](https://github.com/higesho/df-ja/releases/latest/download/DwarfFortress_JP.zip) ([all releases](https://github.com/higesho/df-ja/releases))
