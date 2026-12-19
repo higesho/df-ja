@@ -207,6 +207,8 @@ Advanced filter:	高度な絞り込み:
 Set filter	絞り込みを設定
 items:	品物:
 Will link next (need to make %d)	次を連結します（あと%d個必要）
+Will link later (need to make %d)	あとで連結します（あと%d個必要）
+Will link later	あとで連結します
 Will link next	次を連結します
 1 trader is ready to trade	交易の準備ができた商人が1人います
 # ユニット画面の機嫌の表示（gui/unit-info-viewer）。値は別の文字列として続けて描かれるので、末尾の空白まで含める
@@ -308,6 +310,3 @@ Waiting for items:	品物待ち:
 Position in line	順番
 make top priority	最優先にする
 Block or Boulder or Log	ブロックか石塊か丸太
-Will link later	あとで紐づけ
-Will link next	次に紐づけ
-need to make	要作成

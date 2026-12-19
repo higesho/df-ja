@@ -214,6 +214,8 @@ impl Translator {
         (translated, 0)
       } else if let Some(translated) = translate_parenthesized(string) {
         (translated, 0)
+      } else if let Some(translated) = self.translate_tree_prefix(func, string, bt) {
+        (translated, 0)
       } else {
         if string.contains(", ") {
           // 区切りごとに訳す。英語のまま残る部品が人名などでなければ、英語と日本語が混ざるので使わない
@@ -290,6 +292,29 @@ impl Translator {
       return None;
     }
     Some(format!("{prefix}{ja}{suffix}"))
+  }
+
+  /// DFHack のツリー表示（"└ Will link next (need to make 2)"）。
+  /// 先頭の罫線と空白を外して訳し、記号はそのまま前に戻す。
+  /// （辞書に罫線付きの見出し語を並べなくて済む）
+  fn translate_tree_prefix(&mut self, func: &'static str, string: &str, bt: &str) -> Option<String> {
+    const MARKS: [char; 6] = ['└', '├', '│', '─', '┌', '•'];
+    if !string.starts_with(MARKS) {
+      return None;
+    }
+    let inner = string.trim_start_matches(|c| MARKS.contains(&c) || c == ' ');
+    if inner.is_empty() {
+      return None;
+    }
+    let prefix = string[..string.len() - inner.len()].to_owned();
+    let inner = inner.to_owned();
+    self.depth += 1;
+    let ja = self.translate(func, &inner, bt).0.to_owned();
+    self.depth -= 1;
+    if ja == inner {
+      return None;
+    }
+    Some(format!("{prefix}{ja}"))
   }
 
   fn translate_numbers(&mut self, func: &'static str, string: &str, bt: &str) -> Option<String> {
