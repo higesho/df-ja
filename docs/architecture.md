@@ -290,6 +290,27 @@ LOG_LEVEL:Trace にすると訳せた文字列の呼び出し元も出る。
   交易画面なら `'Select a merchant group to trade with:'` のような文字列が出る
 - 中央寄せの見出し（`^xxxx center`）も呼び出し元ごとなので、同じ方法で探し直す（下の「中央寄せ」を参照）
 
+### 実機でログを取る
+
+`dfint-data/config.txt` を `[LOG_LEVEL:Debug]` にしてから遊ぶと、訳そうとした文字列が
+`### "text" @^rva` の形で `dfint-data/dfint-log.log` に残る。**終わったら `Warn` に戻す。**
+
+画面の操作は `tools/dfclick.ps1` で送る。computer-use の `app_screenshot` が返すフレーム座標を
+そのまま渡せる。注意するのは次の3つ（2026-12-20 に突き止めた）。
+
+- **computer-use の全画面制御（`request_full_control`）が入っていると、DF には何も届かない。**
+  クリックもキーも無反応になる。先に `release_full_control` してから送る
+- **キーは `SendInput` でないと届かない。** `keybd_event`、`PostMessage`、DFHack の
+  `gui.simulateInput` はどれも読まれない（SDL が raw input を使っている）
+- **`SetForegroundWindow` だけでは前面にできない。** `AttachThreadInput` で前面スレッドに
+  繋いでから呼ぶ。前面でないとクリックが通らない
+
+`app_screenshot` や `zoom` の直後は最初のクリックが捨てられることがあるので、
+押したいものの手前に、何も起きない場所へのクリックを1回入れると確実。
+
+商人を呼ぶなど、普通に遊ぶと時間のかかる場面は DFHack から作れる
+（`..\DFHack\hack\dfhack-run.exe force Caravan`、`dfhack-run lua "df.global.pause_state=false"`）。
+
 ### 5.5 文テンプレートの取り出し直し
 
 ```
