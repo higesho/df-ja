@@ -227,8 +227,7 @@ No citizens are currently displeased.	いま、機嫌が「不満げな」の市
 No citizens are currently content.	いま、機嫌が「満足」の市民はいません。
 No citizens are currently pleased.	いま、機嫌が「喜んだ」の市民はいません。
 No citizens are currently happy.	いま、機嫌が「幸せ」の市民はいません。
-No citizens are currently ecstatic.	いま、機嫌が「有頂天」の市民はいません。
-
+No citizens are currently ecstatic.	いま、機嫌が「有頂天」の市民はいません。
 # --- DFHack 53.17-r2 で増えたもの ---
 # 新しい修正ツール fix/repause（操作パネルの「不具合の修正」）
 Prevents the game from re-pausing right after the first unpause when "pause on load" is enabled.	「読み込み時に一時停止」が有効なとき、最初に一時停止を解除した直後にまた停止するのを防ぎます。
@@ -243,8 +242,7 @@ cannot end, the game keeps deferring migrant waves, caravans, and	ゲームは�
 diplomats, and your fort will stop receiving them.	要塞にそれらが来なくなります。
 Running fix/retrieve-units retrieves units that are stuck off the	fix/retrieve-units を実行すると、マップ外で動けないユニットを
 map so that the invasion can be fought and resolved.	呼び戻し、侵攻を戦って終わらせられるようになります。
-Would you like to run fix/retrieve-units now?	いま fix/retrieve-units を実行しますか？
-
+Would you like to run fix/retrieve-units now?	いま fix/retrieve-units を実行しますか？
 # --- 通知の説明（gui/notify の設定一覧） ---
 Reports missing nemesis records, indicating savegame corruption.	nemesis 記録の欠落（セーブデータの破損の兆候）を報告します。
 Notifies when a squad is stuck on the world map.	分隊が世界地図上で動けなくなっているときに知らせます。
@@ -263,14 +261,12 @@ Gives a summary of visible wildlife on the map.	マップ上で見えている�
 Shows number of injured citizens and a warning if there is no functional hospital.	負傷した市民の数と、使える病院が無い場合の警告を表示します。
 Warns when job postings stay unclaimed for more than a day while labormanager (or monitor mode) is active.	labormanager（または monitor モード）が動いているとき、仕事の募集が1日以上引き受けられないままなら警告します。
 Shows a suffocation bar when you are drowning or breathless.	溺れているときや息ができないときに、窒息の度合いを表示します。
-Shows a bleeding bar when you are losing blood.	出血しているときに、失血の度合いを表示します。
-
+Shows a bleeding bar when you are losing blood.	出血しているときに、失血の度合いを表示します。
 # --- 通知の画面に出る短い文 ---
 Last save:	最後のセーブ:
 autotraining: no squads selected	autotraining: 分隊が選ばれていません
 moody dwarf can't find needed workshop!	憑かれたドワーフが必要な工房を見つけられません！
-moody dwarf can't find needed item!	憑かれたドワーフが必要な品物を見つけられません！
-
+moody dwarf can't find needed item!	憑かれたドワーフが必要な品物を見つけられません！
 # --- nemesis 記録の欠落の知らせ（セーブデータの破損） ---
 nemesis vector not sorted	nemesis の並びが整っていません
 This save game may be corrupt.	このセーブデータは壊れている可能性があります。
@@ -283,8 +279,35 @@ permanently disappear	完全に消えます
 if they leave the map or	マップから離れたとき、または
 if the fort is retired.	要塞を引退させたときです。
 These units on the map are missing their nemesis records:	マップ上の次のユニットは nemesis 記録が欠けています:
-No units on the map are missing their nemesis records.	マップ上に nemesis 記録が欠けたユニットはありません。
-
+No units on the map are missing their nemesis records.	マップ上に nemesis 記録が欠けたユニットはありません。
 # --- 建設の計画・交易の画面 ---
 Choose filters	絞り込みを選ぶ
 Select by value	価値で選ぶ
+Choose items	品物を選ぶ
+Choose items:	品物を選ぶ:
+Select trade goods	交易品を選ぶ
+Select all/none	すべて選ぶ/外す
+Logs	丸太
+Boulders	石塊
+Bars	延べ棒
+Material	素材
+Value	価値
+Max	最大
+*Superior*	*高級品*
+name	名前
+status	状態
+
+# --- ウィジェットの位置調整 ---
+Left	左
+Right	右
+Down	下
+
+# --- 建築・資材待ち ---
+Building materials	建築資材
+Waiting for items:	品物待ち:
+Position in line	順番
+make top priority	最優先にする
+Block or Boulder or Log	ブロックか石塊か丸太
+Will link later	あとで紐づけ
+Will link next	次に紐づけ
+need to make	要作成
