@@ -124,8 +124,23 @@ MATERIAL_SUFFIXES = {
     # 内臓（冒険者の食べ物 "wombat tripe"）
     "skull": "頭蓋骨",
     "tripe": "胃袋", "liver": "レバー", "lungs": "肺", "lung": "肺", "heart": "心臓", "brain": "脳", "kidney": "腎臓",
+    # 体の組織（素材の一覧 "Aardvark pancreatic tissue" など。raw の STATE_NAME の並び）
+    "muscle": "筋肉", "muscle tissue": "筋肉の組織", "fatty tissue": "脂肪の組織", "sinew": "腱", "cartilage": "軟骨", "gut": "腸", "gut tissue": "腸の組織",
+    "nervous tissue": "神経の組織", "brain tissue": "脳の組織", "lung tissue": "肺の組織", "kidney tissue": "腎臓の組織",
+    "pancreatic tissue": "膵臓の組織", "bone meal": "骨粉", "pearl": "真珠", "eggshell": "卵殻", "eggshell powder": "卵殻の粉",
+    "sponge": "海綿", "talon": "鉤爪", "antler": "枝角", "fur": "毛皮", "beak": "くちばし",
     "parchment": "羊皮紙", "sweetbread": "胸腺", "intestines": "腸", "gizzard": "砂肝", "spleen": "脾臓", "pancreas": "膵臓", "eye": "目玉",
 }
+
+# 体から出るもの。凍る・沸く・溶けると名前の頭に状態が付く（"dwarf frozen blood"）
+for _en, _ja in {
+    "blood": "血", "ichor": "体液", "goo": "ねばねば", "slime": "粘液", "pus": "膿", "milk": "乳", "tears": "涙", "spit": "唾液",
+    "sweat": "汗", "egg white": "卵白", "egg yolk": "卵黄", "ink": "墨", "extract": "エキス", "venom": "毒",
+    "fat": "脂肪", "tallow": "獣脂", "soap": "石鹸", "wax": "蝋", "cheese": "チーズ",
+}.items():
+    MATERIAL_SUFFIXES.setdefault(_en, _ja)
+    for _state, _state_ja in (("frozen", "凍った"), ("boiling", "沸き立つ"), ("melted", "溶けた")):
+        MATERIAL_SUFFIXES[f"{_state} {_en}"] = _state_ja + _ja
 
 # 地形タイルの名前の後半（"<素材> wall" など）
 TERRAIN_SUFFIXES = {
@@ -493,11 +508,14 @@ def main():
         ["ITEM", "giant {:MATERIAL} {:ITEM:NOUN}", "巨大な{:MATERIAL}の{:ITEM:NOUN}"],
         ["ITEM", "enormous {:MATERIAL} {:ITEM:NOUN}", "巨大な{:MATERIAL}の{:ITEM:NOUN}"],
     ]
+    # 木の種類を言わない木の品（"wood barrel"）。素材の表の「木材」や語尾の「材」と組むと「材の樽」になる
+    item_rows += [["ITEM", f"wood {en}", f"木の{tr}"] for en, tr in items]
     write_csv(lookups / "items.csv", H, item_rows)
     # 容れ物（"rock nuts Bag (sheep wool)" のような「中身 容れ物（材質）」の真ん中を受ける）。
     # 外側の「（材質）」は engine の translate_parenthesized が外して、ここに「中身 容れ物」だけが来る。
     # ITEM の表から {:ITEM} を参照すると自分自身を指して止まらなくなるので、別の表にしてある
     container_rows = [["CONTAINER:NOUN", en, tr] for en, tr in sorted(CONTAINER_NOUNS.items())]
+    container_rows += [["CONTAINER", f"wood {en}", f"木の{tr}"] for en, tr in sorted(CONTAINER_NOUNS.items())]
     container_rows += [["CONTAINER:FOR", en, tr] for en, tr in sorted(CONTAINER_FOR.items())]
     container_rows += [
         ["CONTAINER", "{:ITEM} {:CONTAINER:NOUN}", "{:ITEM}の{:CONTAINER:NOUN}"],

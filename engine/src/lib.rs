@@ -1,10 +1,13 @@
 #![allow(non_upper_case_globals)]
 #![allow(non_camel_case_types)]
 
+mod buttons;
+mod clamp;
 mod config;
 mod df;
 mod dfhack;
 mod encodings;
+mod erase;
 mod font;
 mod hooks;
 mod offsets;

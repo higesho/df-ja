@@ -33,6 +33,7 @@ static FRESH: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new
 
 pub fn mark_fresh() {
   FRESH.store(true, std::sync::atomic::Ordering::Relaxed);
+  crate::erase::flush();
 }
 
 pub fn take_fresh() -> bool {
@@ -259,6 +260,23 @@ impl Screen {
     }
 
     self.prev = mem::take(&mut self.next);
+  }
+
+  /// 矩形を1色で塗る（画素で指定）
+  pub fn add_box(&mut self, x: i32, y: i32, w: u32, h: u32, color: &df::common::Color) {
+    self.begin_frame();
+    let df::common::Color { r, g, b } = *color;
+    mix(&mut self.frame_hash, 0x0b0_0000_0000 ^ (x as i64 as u64));
+    mix(&mut self.frame_hash, y as i64 as u64);
+    mix(&mut self.frame_hash, (w as u64) << 32 | h as u64);
+    mix(&mut self.frame_hash, (r as u64) << 16 | (g as u64) << 8 | b as u64);
+    grow(&mut self.frame_rect, x, y, w as i32, h as i32);
+
+    let canvas = self.canvas_ptr as *mut sdl::SDL_Surface;
+    unsafe {
+      let value = sdl::SDL_MapRGBA((*canvas).format, r, g, b, 255);
+      sdl::SDL_FillRect(canvas, Rect::new(x, y, w, h).raw(), value);
+    }
   }
 
   pub fn add_cover(&mut self, cover: Cover) {

@@ -200,14 +200,14 @@ Prepared Food Barrel (maple) <#8>	調理済み食品の樽（カエデ） <#8>
 This is a Prepared Food Barrel (maple) <#8>.	これは調理済み食品の樽（カエデ） <#8>だ。
 Farmers guild	農家ギルド
 Rangers guild	レンジャーギルド
-Patient	忍耐強い
-patient	患者
+Patient	辛抱強い
+patient	辛抱強い
 She was blissful dining in a fantastic dining room.	彼女はすばらしい食堂で食事をした際に、幸福を感じていた。
 She was blissful remembering dining in a fantastic dining room.	彼女はすばらしい食堂で食事をした際のことを思い出し、幸福を感じていた。
 She was blissful remembering sleeping in a very good bedroom.	彼女はとても良い寝室で眠った際のことを思い出し、幸福を感じていた。
 Embarrassed dwelling upon the lack of chairs.	椅子の不足を思い返し、恥ずかしさを感じた。
-Satisfied remembering creating an artifact.	アーティファクトを作った際のことを思い出し、満足を感じた。
-Enjoyment remembering playing with a toy axe.	おもちゃの斧で遊んでいる際のことを思い出し、楽しみを感じた。
+Satisfied remembering creating an artifact.	アーティファクトを作った際のことを思い出し、満足した。
+Enjoyment remembering playing with a toy axe.	おもちゃの斧で遊んでいる際のことを思い出し、楽しさを感じた。
 Creator of Kiddirtost	Kiddirtostの作者
 Pray to Aval	Avalに祈る
 (Rusty)	(なまり)

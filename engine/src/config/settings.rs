@@ -97,7 +97,7 @@ impl Settings {
             Some("center") => {
               settings.center_callers.insert(caller.to_owned());
             }
-            // "^390bb7 clamp" は、英語の文字数ぶんの幅に収まるよう訳を切り詰める
+            // "^390bb7 clamp" は、右隣の文字に届く訳をその手前で縮める
             Some("clamp") => {
               settings.clamp_callers.insert(caller.to_owned());
             }

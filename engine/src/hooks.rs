@@ -2,7 +2,7 @@ use anyhow::Result;
 use raw::{delete_cxxstring, new_cxxstring_n_chars};
 use retour::static_detour;
 
-use super::{df, encodings, offsets, paragraph, screen, tabs, translator, utils, wrap};
+use super::{buttons, clamp, df, encodings, erase, offsets, paragraph, screen, tabs, translator, utils, wrap};
 
 use r#macro::hook;
 
@@ -20,6 +20,7 @@ pub unsafe fn attach_all() -> Result<()> {
   attach_addcoloredst()?;
   attach_wrap_lines()?;
   attach_add_tile()?;
+  attach_addchar()?;
 
   Ok(())
 }
@@ -38,6 +39,7 @@ pub unsafe fn enable_all() -> Result<()> {
   enable_addcoloredst()?;
   enable_wrap_lines()?;
   enable_add_tile()?;
+  enable_addchar()?;
 
   Ok(())
 }
@@ -56,6 +58,7 @@ pub unsafe fn disable_all() -> Result<()> {
   disable_addcoloredst()?;
   disable_wrap_lines()?;
   disable_add_tile()?;
+  disable_addchar()?;
 
   Ok(())
 }
@@ -137,10 +140,12 @@ fn colored_segments(en: &[u8], colors: &[u8], ja: &str) -> Vec<(String, u8)> {
     if word.is_empty() {
       continue;
     }
-    if let Some(tr) = translator::lookup_term(word) {
-      if let Some(pos) = ja.find(tr.as_str()) {
-        marks.push((pos, pos + tr.len(), c));
-      }
+    // 感情の語は「疑いを抱いていた」のような述語で訳すので、辞書の訳が見つからなければ述語から探す
+    let found = translator::lookup_term(word)
+      .filter(|tr| ja.contains(tr.as_str()))
+      .or_else(|| translator::phrases::feeling_word(word, ja));
+    if let Some((tr, pos)) = found.and_then(|tr| ja.find(tr.as_str()).map(|pos| (tr, pos))) {
+      marks.push((pos, pos + tr.len(), c));
     }
   }
   marks.sort();
@@ -284,35 +289,6 @@ fn justify_shift(gps: usize, bt: &str, just: u8, space: i32, en: &str, text_px: 
   (encodings::string_width_in_pixels(en) as i32 - text_px as i32) / 2
 }
 
-/// 枠の幅が英語の文字数で決まっている箇所（交易画面の品物の一覧など）では、
-/// 訳が長いと隣の列に重なってしまう。no-translate-callers.txt に "clamp" と書いた
-/// 呼び出し元では、英語と同じ枠に収まるところまで訳を切り詰めて「…」を付ける。
-///
-/// 枠の幅は「英語の文字数 × 1マスの幅」。ゲームは自分でも長い名前を "..." で切っているので、
-/// 切られた英語が来たときもその幅に合わせることになる
-fn clamp_to_english(caller: &str, en: &str, ja: &str) -> Option<String> {
-  if !crate::config::CONFIG.settings.clamp_callers.contains(caller) {
-    return None;
-  }
-  let limit = en.chars().count() as u32 * screen::CANVAS_FONT_WIDTH as u32;
-  if encodings::string_width_in_pixels(ja) <= limit {
-    return None;
-  }
-  let ellipsis = encodings::char_width_in_pixels('…');
-  let mut out = String::new();
-  let mut width = 0;
-  for ch in ja.chars() {
-    let w = encodings::char_width_in_pixels(ch);
-    if width + w + ellipsis > limit {
-      break;
-    }
-    out.push(ch);
-    width += w;
-  }
-  out.push('…');
-  Some(out)
-}
-
 /// 訳を横にずらして描いたとき、ゲームが背景（空白）を描く位置もタイル単位で合わせる。
 ///
 /// ゲームは addst に渡された文字列のぶんだけ背景を塗る。訳だけをずらすと、元の位置に背景が残って
@@ -363,15 +339,14 @@ fn addst(gps: usize, string_address: usize, just: u8, space: i32) {
   let (text, tiles) = {
     let mut translator = translator::TRANSLATOR.write();
     let (content, shift) = if plain { (string.as_str(), 0) } else { translator.translate("addst", &string, &bt) };
-    let caller = bt.split('/').next().unwrap_or("");
-    let clamped = clamp_to_english(caller, &string, content);
-    let content: &str = clamped.as_deref().unwrap_or(content);
     let extra = justify_shift(gps, &bt, just, space, &string, encodings::string_width_in_pixels(content));
     (
       screen::Text::new((content, shift + extra)).by_gps(gps),
       background_shift_tiles(&bt, space, extra),
     )
   };
+  clamp::fit(&text.coord);
+  clamp::remember(bt.split('/').next().unwrap_or(""), text.coord.clone(), &text.data);
   let width = screen::SCREEN.write().add_text(text);
 
   if tiles != 0 {
@@ -405,9 +380,6 @@ fn addst_flag(gps: usize, string_address: usize, just: u8, space: i32, sflag: u3
   let text = {
     let mut translator = translator::TRANSLATOR.write();
     let (content, shift) = if plain { (string.as_str(), 0) } else { translator.translate("addst_flag", &string, &bt) };
-    let caller = bt.split('/').next().unwrap_or("");
-    let clamped = clamp_to_english(caller, &string, content);
-    let content: &str = clamped.as_deref().unwrap_or(content);
     let extra = justify_shift(gps, &bt, just, space, &string, encodings::string_width_in_pixels(content));
     screen::Text::new((content, shift + extra)).by_gps(gps).with_sflag(sflag)
   };
@@ -434,9 +406,6 @@ fn top_addst(gps: usize, string_address: usize, just: u8, space: i32) {
   let text = {
     let mut translator = translator::TRANSLATOR.write();
     let (content, shift) = if plain { (string.as_str(), 0) } else { translator.translate("top_addst", &string, &bt) };
-    let caller = bt.split('/').next().unwrap_or("");
-    let clamped = clamp_to_english(caller, &string, content);
-    let content: &str = clamped.as_deref().unwrap_or(content);
     let extra = justify_shift(gps, &bt, just, space, &string, encodings::string_width_in_pixels(content));
     screen::Text::new((content, shift + extra)).by_gps(gps)
   };
@@ -445,6 +414,16 @@ fn top_addst(gps: usize, string_address: usize, just: u8, space: i32) {
   let dummy_ptr = new_cxxstring_n_chars(width, ' ' as u8);
   unsafe { original!(gps, dummy_ptr, just, space) };
   delete_cxxstring(dummy_ptr);
+}
+
+/// graphicst::addchar(ch, advance): いまの位置に1文字を置く。0 は「消す」
+#[hook]
+fn addchar(gps: usize, ch: u8, advance: i8) {
+  unsafe { original!(gps, ch, advance) };
+  if ch == 0 && advance == 0 {
+    let at = df::gps::read_coord(gps);
+    erase::on_erase(at.x, at.y);
+  }
 }
 
 /// graphicst::add_tile(texpos, ...): タイル1枚を描く。入植の準備画面のタブの見出しだけは
@@ -493,6 +472,7 @@ fn gps_allocate(renderer: usize, x: i32, y: i32, screen_x: u32, screen_y: u32, t
     }
   }
   tabs::TABS.write().reset();
+  buttons::BUTTONS.write().reset();
   screen::SCREEN.write().resize(x, y);
   screen::SCREEN_TOP.write().resize(x, y);
 }
@@ -522,6 +502,9 @@ fn render_screen(renderer: usize) {
   }
   let fresh = FRAME_FRESH.load(std::sync::atomic::Ordering::Relaxed);
   tabs::TABS.write().flush();
+  if fresh {
+    buttons::BUTTONS.write().overlay(*df::globals::GPS);
+  }
   let mut screen = screen::SCREEN.write();
   screen.settle(fresh);
   screen.render(renderer);
@@ -533,6 +516,8 @@ fn update_all(renderer: usize) {
   SCREEN_DRAWN.store(false, std::sync::atomic::Ordering::Relaxed);
   // ゲームは描画フレームごとにここへ来るが、画面を組み立て直すのは処理が進んだ回だけ。
   // 組み立て直しの無い回がどれだけあるかを残しておく（G_FPS_CAP が FPS_CAP 以上だと頻発する）
+  erase::flush();
+  clamp::reset();
   let fresh = screen::take_fresh();
   FRAME_FRESH.store(fresh, std::sync::atomic::Ordering::Relaxed);
   {

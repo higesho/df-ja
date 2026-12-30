@@ -217,6 +217,9 @@ impl Translator {
         (translated, 0)
       } else if let Some(translated) = translate_label(string) {
         (translated, 0)
+      } else if let Some(translated) = phrases::cut_name(string) {
+        // 文テンプレートより先に見る（"Make {1}" が切れた語ごと受けて「クリアのガラスをfi作る」になるため）
+        (translated, 0)
       } else if let Some(translated) = crate::sentence::SENTENCES.translate_text(string) {
         (translated, 0)
       } else if let Some(translated) = translate_truncated(string) {
@@ -522,10 +525,12 @@ fn translate_truncated(string: &str) -> Option<String> {
     Some(pos) => (Some(&stem[..pos]), &stem[pos + 2..]),
     None => (None, stem),
   };
-  let tail_ja = data::USER
-    .complete_prefix(&tail.to_lowercase())
-    .cloned()
-    .or_else(|| lookup_term(tail.trim()).map(|ja| format!("{ja}…")))?;
+  let tail_ja = head
+    .filter(|head| looks_like_name(head))
+    .and_then(|_| phrases::cut_profession(tail))
+    .or_else(|| data::USER.complete_prefix(&tail.to_lowercase()).cloned())
+    .or_else(|| lookup_term(tail.trim()).map(|ja| format!("{ja}…")))
+    .or_else(|| phrases::cut_job_tail(stem))?;
   Some(match head {
     Some(head) => format!("{}, {tail_ja}", lookup_term(head).unwrap_or_else(|| head.to_owned())),
     None => tail_ja,

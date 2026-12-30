@@ -196,6 +196,7 @@ impl Game {
       matcher.add_pattern("wrap_lines", CONFIG.offsets.wrap_lines_pattern.as_str())?;
       matcher.add_pattern("tooltip_init", CONFIG.offsets.tooltip_init_pattern.as_str())?;
       matcher.add_pattern("add_tile", CONFIG.offsets.add_tile_pattern.as_str())?;
+      matcher.add_pattern("addchar", CONFIG.offsets.addchar_pattern.as_str())?;
     }
 
     return Ok(matcher);

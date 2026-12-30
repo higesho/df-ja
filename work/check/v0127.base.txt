@@ -1,0 +1,433 @@
+near a fine door	上質な扉の近くで
+He felt pleasure near a fine door.	彼は上質な扉の近くで、喜びを感じた。
+He felt pleasure near a completely sublime Table.	彼は完璧に見事なテーブルの近くで、喜びを感じた。
+due to inebriation	酩酊のせいで
+She felt euphoric due to inebriation.	彼女は酩酊のせいで、多幸感に包まれた。
+He was blissful sleeping in a good bedroom.	彼は良い寝室で眠った際に、幸福を感じていた。
+She felt love talking with the spouse.	彼女は配偶者と話したことに、愛を感じた。
+He felt satisfied at work.	彼は作業中、満足した。
+She felt fondness talking with a friend.	彼女は友人と話したことに、愛着を覚えた。
+55 Years Old, ♀	55歳（♀）
+55 Years Old	55歳
+1 Year Old, ♂	1歳（♂）
+2 Years Old, ♀	2歳（♀）
+Nish Zasitnakas, expedition leader	Nish Zasitnakas, 遠征隊長
+Aardvark man pancreatic tissue	ツチブタ男の膵臓の組織
+aardvark man kidney tissue	ツチブタ男の腎臓の組織
+Aardvark cartilage	ツチブタの軟骨
+Dwarf frozen blood	ドワーフの凍った血
+wood barrel	木の樽
+wood bin	木の収納箱
+wood bed	木のベッド
+wooden barrel	木製の樽
+oak wood barrel	オーク材の樽
+Oak wood bin	オーク材の収納箱
+(wood barrel)	(木の樽)
+wood crutch	木の松葉杖
+Patient	辛抱強い
+She felt annoyed when caught in the rain.	彼女は雨に降られたとき、苛立ちを覚えた。
+He feels satisfied due to inebriation.	彼は酩酊のせいで、満足している。
+She was in existential crisis after a miscarriage.	彼女は流産の後、実存的危機に陥っていた。
+He was dismayed dwelling upon being caught in the rain.	彼は雨に降られたことを思い返し、うろたえていた。
+She was happy remembering talking with a friend.	彼女は友人と話したことを思い出し、幸せを感じていた。
+He is grumpy near a very fine Bed.	彼は非常に上質なベッドの近くで、不機嫌になっている。
+He is in awe near a completely sublime statue.	彼は完璧に見事な彫像の近くで、畏敬の念を抱いている。
+(pig iron...	(銑鉄の…
+(black br...	(黒青銅の…
+(platinum...	(白金の…
+(copper b...	(銅の…
+(billon b...	(ビロンの…
+(lay pewt...	(並ピューターの…
+(trillion...	(trillion...
+(table cut...	(table cut...
+(bismuth ...	(ビスマス…
+(-porcupine le...	(-porcupine le...
+(prepared ...	(prepared ...
+(iron buck...	(鉄の…
+(sheep woo...	(sheep woo...
+(cave fish...	(cave fish...
+(oak wood b...	(オーク材の…
+(trillion cut yellow grossu...	(トリリアントカット…
++iron short sw...+	+鉄の短剣…+
+(large iron...	(large iron...
+(silver...	(銀の…
+Loading...	読み込み中...
+(giant cave spider silk t...	(巨大洞窟グモの絹の…
+aardvark man skin	ツチブタ男の皮
+aardvark man fat	ツチブタ男の脂肪
+aardvark man muscle	ツチブタ男の筋肉
+aardvark man muscle tissue	ツチブタ男の筋肉の組織
+aardvark man sinew	ツチブタ男の腱
+aardvark man bone	ツチブタ男の骨
+aardvark man bone meal	ツチブタ男の骨粉
+aardvark man cartilage	ツチブタ男の軟骨
+aardvark man hair	ツチブタ男の毛
+aardvark man wool	ツチブタ男の羊毛
+aardvark man feather	ツチブタ男の羽
+aardvark man scale	ツチブタ男の鱗
+aardvark man nail	ツチブタ男の爪
+aardvark man claw	ツチブタ男の鉤爪
+aardvark man talon	ツチブタ男の鉤爪
+aardvark man tooth	ツチブタ男の歯
+aardvark man eye tissue	ツチブタ男の目の組織
+aardvark man nervous tissue	ツチブタ男の神経の組織
+aardvark man brain tissue	ツチブタ男の脳の組織
+aardvark man brain	ツチブタ男の脳
+aardvark man lung tissue	ツチブタ男の肺の組織
+aardvark man heart tissue	ツチブタ男の心臓の組織
+aardvark man liver tissue	ツチブタ男の肝臓の組織
+aardvark man gut tissue	ツチブタ男の腸の組織
+aardvark man gut	ツチブタ男の腸
+aardvark man stomach tissue	ツチブタ男の胃の組織
+aardvark man gizzard tissue	ツチブタ男の砂嚢の組織
+aardvark man pancreatic tissue	ツチブタ男の膵臓の組織
+aardvark man spleen tissue	ツチブタ男の脾臓の組織
+aardvark man leather	ツチブタ男の革
+aardvark man parchment	ツチブタ男の羊皮紙
+aardvark man horn	ツチブタ男の角
+aardvark man hoof	ツチブタ男の蹄
+aardvark man pearl	ツチブタ男の真珠
+aardvark man silk	ツチブタ男の絹
+aardvark man blood	ツチブタ男の血
+aardvark man frozen blood	ツチブタ男の凍った血
+aardvark man boiling blood	ツチブタ男の沸き立つ血
+aardvark man ichor	ツチブタ男の体液
+aardvark man frozen ichor	ツチブタ男の凍った体液
+aardvark man goo	ツチブタ男のねばねば
+aardvark man frozen goo	ツチブタ男の凍ったねばねば
+aardvark man slime	ツチブタ男の粘液
+aardvark man pus	ツチブタ男の膿
+aardvark man shell	ツチブタ男の殻
+aardvark man soap	ツチブタ男の石鹸
+aardvark man tallow	ツチブタ男の獣脂
+aardvark man chitin	ツチブタ男のキチン
+aardvark man milk	ツチブタ男の乳
+aardvark man frozen milk	ツチブタ男の凍った乳
+aardvark man cheese	ツチブタ男のチーズ
+aardvark man egg white	ツチブタ男の卵白
+aardvark man egg yolk	ツチブタ男の卵黄
+aardvark man eggshell	ツチブタ男の卵殻
+aardvark man eggshell powder	ツチブタ男の卵殻の粉
+aardvark man wax	ツチブタ男の蝋
+aardvark man ink	ツチブタ男の墨
+aardvark man sponge	ツチブタ男の海綿
+aardvark man tears	ツチブタ男の涙
+aardvark man spit	ツチブタ男の唾液
+aardvark man sweat	ツチブタ男の汗
+aardvark man venom	ツチブタ男の毒
+aardvark man extract	ツチブタ男のエキス
+aardvark man ivory	ツチブタ男の象牙
+aardvark man tissue	ツチブタ男の組織
+aardvark man fatty tissue	ツチブタ男の脂肪の組織
+aardvark man boiling fat	ツチブタ男の沸き立つ脂肪
+aardvark man melted fat	ツチブタ男の溶けた脂肪
+aardvark man melted tallow	ツチブタ男の溶けた獣脂
+aardvark man fur	ツチブタ男の毛皮
+aardvark man beak	ツチブタ男のくちばし
+aardvark man antler	ツチブタ男の枝角
+Aardvark man skin	ツチブタ男の皮
+Aardvark man fat	ツチブタ男の脂肪
+Aardvark man muscle	ツチブタ男の筋肉
+Aardvark man muscle tissue	ツチブタ男の筋肉の組織
+Aardvark man sinew	ツチブタ男の腱
+Aardvark man bone	ツチブタ男の骨
+Aardvark man bone meal	ツチブタ男の骨粉
+Aardvark man cartilage	ツチブタ男の軟骨
+Aardvark man hair	ツチブタ男の毛
+Aardvark man wool	ツチブタ男の羊毛
+Aardvark man feather	ツチブタ男の羽
+Aardvark man scale	ツチブタ男の鱗
+Aardvark man nail	ツチブタ男の爪
+Aardvark man claw	ツチブタ男の鉤爪
+Aardvark man talon	ツチブタ男の鉤爪
+Aardvark man tooth	ツチブタ男の歯
+Aardvark man eye tissue	ツチブタ男の目の組織
+Aardvark man nervous tissue	ツチブタ男の神経の組織
+Aardvark man brain tissue	ツチブタ男の脳の組織
+Aardvark man brain	ツチブタ男の脳
+Aardvark man lung tissue	ツチブタ男の肺の組織
+Aardvark man heart tissue	ツチブタ男の心臓の組織
+Aardvark man liver tissue	ツチブタ男の肝臓の組織
+Aardvark man gut tissue	ツチブタ男の腸の組織
+Aardvark man gut	ツチブタ男の腸
+Aardvark man stomach tissue	ツチブタ男の胃の組織
+Aardvark man gizzard tissue	ツチブタ男の砂嚢の組織
+Aardvark man spleen tissue	ツチブタ男の脾臓の組織
+Aardvark man kidney tissue	ツチブタ男の腎臓の組織
+Aardvark man leather	ツチブタ男の革
+Aardvark man parchment	ツチブタ男の羊皮紙
+Aardvark man horn	ツチブタ男の角
+Aardvark man hoof	ツチブタ男の蹄
+Aardvark man pearl	ツチブタ男の真珠
+Aardvark man silk	ツチブタ男の絹
+Aardvark man blood	ツチブタ男の血
+Aardvark man frozen blood	ツチブタ男の凍った血
+Aardvark man boiling blood	ツチブタ男の沸き立つ血
+Aardvark man ichor	ツチブタ男の体液
+Aardvark man frozen ichor	ツチブタ男の凍った体液
+Aardvark man goo	ツチブタ男のねばねば
+Aardvark man frozen goo	ツチブタ男の凍ったねばねば
+Aardvark man slime	ツチブタ男の粘液
+Aardvark man pus	ツチブタ男の膿
+Aardvark man shell	ツチブタ男の殻
+Aardvark man soap	ツチブタ男の石鹸
+Aardvark man tallow	ツチブタ男の獣脂
+Aardvark man chitin	ツチブタ男のキチン
+Aardvark man milk	ツチブタ男の乳
+Aardvark man frozen milk	ツチブタ男の凍った乳
+Aardvark man cheese	ツチブタ男のチーズ
+Aardvark man egg white	ツチブタ男の卵白
+Aardvark man egg yolk	ツチブタ男の卵黄
+Aardvark man eggshell	ツチブタ男の卵殻
+Aardvark man eggshell powder	ツチブタ男の卵殻の粉
+Aardvark man wax	ツチブタ男の蝋
+Aardvark man ink	ツチブタ男の墨
+Aardvark man sponge	ツチブタ男の海綿
+Aardvark man tears	ツチブタ男の涙
+Aardvark man spit	ツチブタ男の唾液
+Aardvark man sweat	ツチブタ男の汗
+Aardvark man venom	ツチブタ男の毒
+Aardvark man extract	ツチブタ男のエキス
+Aardvark man ivory	ツチブタ男の象牙
+Aardvark man tissue	ツチブタ男の組織
+Aardvark man fatty tissue	ツチブタ男の脂肪の組織
+Aardvark man boiling fat	ツチブタ男の沸き立つ脂肪
+Aardvark man melted fat	ツチブタ男の溶けた脂肪
+Aardvark man melted tallow	ツチブタ男の溶けた獣脂
+Aardvark man fur	ツチブタ男の毛皮
+Aardvark man beak	ツチブタ男のくちばし
+Aardvark man antler	ツチブタ男の枝角
+dwarf skin	ドワーフの皮
+dwarf fat	ドワーフの脂肪
+dwarf muscle	ドワーフの筋肉
+dwarf muscle tissue	ドワーフの筋肉の組織
+dwarf sinew	ドワーフの腱
+dwarf bone	ドワーフの骨
+dwarf bone meal	ドワーフの骨粉
+dwarf cartilage	ドワーフの軟骨
+dwarf hair	ドワーフの毛
+dwarf wool	ドワーフの羊毛
+dwarf feather	ドワーフの羽
+dwarf scale	ドワーフの鱗
+dwarf nail	ドワーフの爪
+dwarf claw	ドワーフの鉤爪
+dwarf talon	ドワーフの鉤爪
+dwarf tooth	ドワーフの歯
+dwarf eye tissue	ドワーフの目の組織
+dwarf nervous tissue	ドワーフの神経の組織
+dwarf brain tissue	ドワーフの脳の組織
+dwarf brain	ドワーフの脳
+dwarf lung tissue	ドワーフの肺の組織
+dwarf heart tissue	ドワーフの心臓の組織
+dwarf liver tissue	ドワーフの肝臓の組織
+dwarf gut tissue	ドワーフの腸の組織
+dwarf gut	ドワーフの腸
+dwarf stomach tissue	ドワーフの胃の組織
+dwarf gizzard tissue	ドワーフの砂嚢の組織
+dwarf pancreatic tissue	ドワーフの膵臓の組織
+dwarf spleen tissue	ドワーフの脾臓の組織
+dwarf kidney tissue	ドワーフの腎臓の組織
+dwarf leather	ドワーフの革
+dwarf parchment	ドワーフの羊皮紙
+dwarf horn	ドワーフの角
+dwarf hoof	ドワーフの蹄
+dwarf pearl	ドワーフの真珠
+dwarf silk	ドワーフの絹
+dwarf blood	ドワーフの血
+dwarf frozen blood	ドワーフの凍った血
+dwarf boiling blood	ドワーフの沸き立つ血
+dwarf ichor	ドワーフの体液
+dwarf frozen ichor	ドワーフの凍った体液
+dwarf goo	ドワーフのねばねば
+dwarf frozen goo	ドワーフの凍ったねばねば
+dwarf slime	ドワーフの粘液
+dwarf pus	ドワーフの膿
+dwarf shell	ドワーフの殻
+dwarf soap	ドワーフの石鹸
+dwarf tallow	ドワーフの獣脂
+dwarf chitin	ドワーフのキチン
+dwarf milk	ドワーフの乳
+dwarf frozen milk	ドワーフの凍った乳
+dwarf cheese	ドワーフのチーズ
+dwarf egg white	ドワーフの卵白
+dwarf egg yolk	ドワーフの卵黄
+dwarf eggshell	ドワーフの卵殻
+dwarf eggshell powder	ドワーフの卵殻の粉
+dwarf wax	ドワーフの蝋
+dwarf ink	ドワーフの墨
+dwarf sponge	ドワーフの海綿
+dwarf tears	ドワーフの涙
+dwarf spit	ドワーフの唾液
+dwarf sweat	ドワーフの汗
+dwarf venom	ドワーフの毒
+dwarf extract	ドワーフのエキス
+dwarf ivory	ドワーフの象牙
+dwarf tissue	ドワーフの組織
+dwarf fatty tissue	ドワーフの脂肪の組織
+dwarf boiling fat	ドワーフの沸き立つ脂肪
+dwarf melted fat	ドワーフの溶けた脂肪
+dwarf melted tallow	ドワーフの溶けた獣脂
+dwarf fur	ドワーフの毛皮
+dwarf beak	ドワーフのくちばし
+dwarf antler	ドワーフの枝角
+emu skin	エミューの皮
+emu fat	エミューの脂肪
+emu muscle	エミューの筋肉
+emu muscle tissue	エミューの筋肉の組織
+emu sinew	エミューの腱
+emu bone	エミューの骨
+emu bone meal	エミューの骨粉
+emu cartilage	エミューの軟骨
+emu hair	エミューの毛
+emu wool	エミューの羊毛
+emu feather	エミューの羽
+emu scale	エミューの鱗
+emu nail	エミューの爪
+emu claw	エミューの鉤爪
+emu talon	エミューの鉤爪
+emu tooth	エミューの歯
+emu eye tissue	エミューの目の組織
+emu nervous tissue	エミューの神経の組織
+emu brain tissue	エミューの脳の組織
+emu brain	エミューの脳
+emu lung tissue	エミューの肺の組織
+emu heart tissue	エミューの心臓の組織
+emu liver tissue	エミューの肝臓の組織
+emu gut tissue	エミューの腸の組織
+emu gut	エミューの腸
+emu stomach tissue	エミューの胃の組織
+emu gizzard tissue	エミューの砂嚢の組織
+emu pancreatic tissue	エミューの膵臓の組織
+emu spleen tissue	エミューの脾臓の組織
+emu kidney tissue	エミューの腎臓の組織
+emu leather	エミューの革
+emu parchment	エミューの羊皮紙
+emu horn	エミューの角
+emu hoof	エミューの蹄
+emu pearl	エミューの真珠
+emu silk	エミューの絹
+emu blood	エミューの血
+emu frozen blood	エミューの凍った血
+emu boiling blood	エミューの沸き立つ血
+emu ichor	エミューの体液
+emu frozen ichor	エミューの凍った体液
+emu goo	エミューのねばねば
+emu frozen goo	エミューの凍ったねばねば
+emu slime	エミューの粘液
+emu pus	エミューの膿
+emu shell	エミューの殻
+emu soap	エミューの石鹸
+emu tallow	エミューの獣脂
+emu chitin	エミューのキチン
+emu milk	エミューの乳
+emu frozen milk	エミューの凍った乳
+emu cheese	エミューのチーズ
+emu egg white	エミューの卵白
+emu egg yolk	エミューの卵黄
+emu eggshell	エミューの卵殻
+emu eggshell powder	エミューの卵殻の粉
+emu wax	エミューの蝋
+emu ink	エミューの墨
+emu sponge	エミューの海綿
+emu tears	エミューの涙
+emu spit	エミューの唾液
+emu sweat	エミューの汗
+emu venom	エミューの毒
+emu extract	エミューのエキス
+emu ivory	エミューの象牙
+emu tissue	エミューの組織
+emu fatty tissue	エミューの脂肪の組織
+emu boiling fat	エミューの沸き立つ脂肪
+emu melted fat	エミューの溶けた脂肪
+emu melted tallow	エミューの溶けた獣脂
+emu fur	エミューの毛皮
+emu beak	エミューのくちばし
+emu antler	エミューの枝角
+Assemble adamantine ballista ar...	アダマンタインのバリスタの矢を組み立てる
+Assemble bismuth bronze b...	ビスマス青銅のバリスタの矢を組み立てる
+Assemble black bron...	黒青銅の…を組み立てる
+Assemble fine pewte...	上質ピューターの…を組み立てる
+Assemble fine pewter ballista a...	上質ピューターのバリスタの矢を組み立てる
+Assemble glowing me...	光る金属の…を組み立てる
+Assemble glowing metal ba...	光る金属のバリスタの矢を組み立てる
+Assemble iron balli...	鉄のバリスタの矢を組み立てる
+Assemble rose gold ballis...	ローズゴールドのバリスタの矢を組み立てる
+Encrust Finished Goods Wi...	Encrust Finished Goods Wi...
+Forge adamantine sh...	アダマンタインの…を鍛造する
+Forge bismuth bronz...	ビスマス青銅の…を鍛造する
+Forge bismuth bronze cros...	ビスマス青銅のクロスボウを鍛造する
+Forge bismuth bronze mail...	ビスマス青銅の鎖帷子を鍛造する
+Forge bismuth bronze war ...	ビスマス青銅のウォーハンマーを鍛造する
+Forge black bronze mail s...	黒青銅の鎖帷子を鍛造する
+Forge black bronze short ...	黒青銅の短剣を鍛造する
+Forge copper war ha...	銅のウォーハンマーを鍛造する
+Forge glowing metal mail ...	光る金属の鎖帷子を鍛造する
+Forge glowing metal wheel...	光る金属の手押し車を鍛造する
+Forge glowing metal...	光る金属の…を鍛造する
+Forge large, serrat...	…を鍛造する
+Forge large, serrated cop...	大型の鋸状の銅の…を鍛造する
+Forge large, serrated fine pewt...	大型の鋸状の上質ピューターの…を鍛造する
+Forge pair of adama...	アダマンタインの…を一対鍛造する
+Forge pair of bismu...	…を一対鍛造する
+Forge pair of bismuth bronze hi...	ビスマス青銅の…を一対鍛造する
+Forge pair of black bronz...	黒青銅の…を一対鍛造する
+Forge pair of coppe...	銅の…を一対鍛造する
+Forge pair of copper high...	銅のハイブーツを一対鍛造する
+Forge pair of fine ...	上質ピューターの…を一対鍛造する
+Forge pair of fine pewter high ...	上質ピューターのハイブーツを一対鍛造する
+Forge pair of iron ...	鉄の…を一対鍛造する
+Forge pair of silve...	銀の…を一対鍛造する
+Forge pair of sterling silver h...	スターリングシルバーの…を一対鍛造する
+Forge rose gold whe...	ローズゴールドの手押し車を鍛造する
+Forge silver mail s...	銀の鎖帷子を鍛造する
+Forge silver wheelb...	銀の手押し車を鍛造する
+Forge sterling silv...	スターリングシルバーの…を鍛造する
+Forge sterling silver bre...	スターリングシルバーの胸当てを鍛造する
+Forge sterling silver sho...	スターリングシルバーの…を鍛造する
+Forge three black bronze ...	黒青銅の…を3つ鍛造する
+Forge three iron go...	鉄のゴブレットを3つ鍛造する
+Make cave spider silk arm...	洞窟グモの絹の…を作る
+Make cave spider silk bra...	洞窟グモの絹の…を作る
+Make cave spider silk cro...	洞窟グモの絹の…を作る
+Make cave spider silk gau...	洞窟グモの絹の篭手を作る
+Make cave spider silk hat...	洞窟グモの絹のハッチカバーを作る
+Make cave spider silk training ...	洞窟グモの絹の…を作る
+Make cave spider silk wat...	洞窟グモの絹の水袋を作る
+Make clear glass ba...	透明ガラスの…を作る
+Make clear glass fl...	透明ガラスの…を作る
+Make clear glass ga...	透明ガラスの篭手を作る
+Make clear glass ne...	透明ガラスの巣箱を作る
+Make clear glass training...	透明ガラスの…を作る
+Make clear glass wh...	透明ガラスの…を作る
+Make crystal glass armor ...	クリスタルガラスの鎧立てを作る
+Make crystal glass traini...	水晶ガラスの…を作る
+Make green glass ba...	緑ガラスの…を作る
+Make green glass fi...	緑ガラスの…を作る
+Make green glass fl...	緑ガラスの…を作る
+Make green glass ne...	緑ガラスの巣箱を作る
+Make green glass tr...	緑ガラスの…を作る
+Make green glass training...	緑ガラスの…を作る
+Make green glass wh...	緑ガラスの…を作る
+Make horn training ...	角の…を作る
+Make ivory/tooth am...	…を作る
+Make ivory/tooth ar...	…を作る
+Make ivory/tooth ba...	…を作る
+Make ivory/tooth br...	…を作る
+Make ivory/tooth bu...	…を作る
+Make ivory/tooth ha...	…を作る
+Make ivory/tooth qu...	…を作る
+Make ivory/tooth wi...	…を作る
+Make leather traini...	革の…を作る
+Make quicklime from limes...	生石灰を作る…
+Make quicklime from...	生石灰を作る…
+Make wooden weapon ...	木製の武器立てを作る
+Nish Zasitnakas, expe...	Nish Zasitnakas, 遠征隊長
+Spin thread from an...	糸を紡ぐ…
+"Greetings from the Mountainhomes.  Your efforts are legend there.  Let us trade!"	「山の家からの挨拶。あなたの功績はあちらで伝説になっている。さあ、取引しよう！」
+"Greetings from the outer lands.  Your efforts are legend there.  Let us trade!"	「外の土地からの挨拶。あなたの功績はあちらで伝説になっている。さあ、取引しよう！」
+"Greetings.  We are enchanted by your more ethical works.  We've come to trade."	「よう。お前たちのより倫理的な仕事に、すっかり魅了されてるんだ。取引しに来たんだ。」
+"[Chuckles]  How droll.  What do you offer in trade?"	「[Chuckles]  なんとも面白いな。代わりに何を出してくれるんだ？」
+"Ah, but my goods are not free!  What do you offer in trade?"	「ああ、だが俺の品物はただじゃないぞ！代わりに何を出してくれるんだ？」
+"You wish to make an offering to our leader?  This would please us greatly.  What do you offer?"	「うちの長に捧げ物をしたいのか？それはとても喜ばしいことだ。何をくれるんだ？」
+"Do not tempt me!  My beasts of burden cannot possibly haul such a load."	「その気にさせないでくれ！うちの荷駄獣じゃ、こんな荷は到底運べないぜ。」
+Let us trade!	取引しよう！

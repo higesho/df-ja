@@ -204,7 +204,7 @@ Dwarf Fortress.exe ──(起動時に読み込む)── dfhooks.dll（engine/ 
 | translations/monster-names.tsv | 夜の生き物・悪魔の名前の部品（形容詞・種類）。build.py が全組み合わせを辞書に足す | raw のスクリプト `creatures.lua` に依存 |
 | translations/combat.tsv | 戦闘の文テンプレート（`tools/combat_templates.py` が作る。手で直さない） | なし |
 | translations/prefs.tsv | 好みの「〜ゆえに」（"donkeys for their stubborness"）。`tools/pref_combos.py` が raw の `[PREFSTRING:..]` と生き物・植物の名前から実際にある組み合わせだけ作る（約1300件。手で直さない） | raw の `[PREFSTRING:..]` に依存 |
-| translations/thoughts.tsv | 思考タブの感情の文テンプレート（"He was angry after …"）。`tools/thought_templates.py` が感情の語（実行ファイルの一覧 127語）× 主語 × be/felt の形で作る（約6400件。手で直さない） | なし |
+| translations/thoughts.tsv | 思考タブの感情の文テンプレート（"He was angry after …"）。`tools/thought_templates.py` が感情の語（実行ファイルの一覧 127語）× 主語 × be/felt の形で作る（約7700件。手で直さない）。訳は語ごとに述語の形で持つ（"suspicious" → 「疑いを抱いて」） | なし |
 | translations/thought-causes.tsv | 思考タブの「きっかけ」の句のうち、文テンプレート（group e44340）で訳せなかったもの。`tools/thought_causes.py` で候補を洗い出し、手で訳す | なし |
 | translations/bodyparts.tsv / gems.tsv | 体の部位・宝石の名前 | なし |
 | translations/sentences.tsv / sentences-fix.tsv | 文テンプレートの部品の訳 | **group（RVA）が依存**。`tools/sentences/rekey.py` で引き継ぐ |
@@ -591,7 +591,7 @@ powershell -ExecutionPolicy Bypass -File tools\package.ps1 -Build
 - 戦闘の記録や芸術品の説明は組み合わせが多く、テンプレートの照合率が低い可能性がある
 - 1行の文字列（addst）は表示幅がゲーム側で決まっているので、日本語が長いと隣の表示と重なることがある。
   交易画面の品物の一覧のように重なりが目立つところは、`data/no-translate-callers.txt` に
-  `<呼び出し元> clamp` と書くと、英語の文字数ぶんの幅に収まるまで訳を切り詰めて「…」を付ける
+  `<呼び出し元> clamp` と書くと、右隣に描かれた文字の手前で訳を縮めて「…」を付ける（`engine/src/clamp.rs`）
 - ユニット画面の思考・性格の行（ADDCOLOREDST）の強調色は、色の付いた英単語の辞書の訳が訳文にそのまま含まれるときだけ付く
 - WRAP_LINES で折り返した行が addst / addcoloredst 以外の経路で描かれると、仮の文字列（空白に見える 0xFF）がそのまま出て空欄になる
 - 怪物の**見た目の説明文**（"An enormous serpent composed of sandy loam.  It has wings and it undulates rhythmically.  Beware its deadly spittle!"）は `tools/beast_desc_templates.py` が訳を作る。文の形は5つで、ゲームは世界生成のときに Lua（`data/vanilla/vanilla_procedural/scripts/generators/creatures/shared_info.lua` の `build_description`）で組み立て、生き物のカーストの説明としてセーブに埋め込む（忘れられし獣・巨人・悪魔・夜の生き物・獣人・実験体・天使が同じ処理）。部品の英語は `tools/beast_desc_extract.py` が Lua と raw から集めて `work/beast_parts.tsv` に書き、訳は `translations/beast-parts.tsv`。生成物は `translations/beast-terms.tsv`（辞書 7700件）と `translations/beast-desc.tsv`（テンプレート 293件）

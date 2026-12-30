@@ -6589,7 +6589,7 @@
 38d820	core	All I see here is not enough.	ここにあるものじゃ、まだ全然足りないな{REST}
 38d820	core	Are these gifts?	これは贈り物なのか？{REST}
 38d820	core	At no price?	ただで？{REST}
-38d820	core	Do not tempt me!	誘惑するな！{REST}
+38d820	core	Do not tempt me!	その気にさせないでくれ！{REST}
 38d820	core	Do reflect.	よく考えてみろ{REST}
 38d820	core	Do you wish to trade or to make an offering to our leader?	取引がしたいのか、それともうちの長に捧げ物をしたいのか？{REST}
 38d820	core	Do you wish to trade?	取引がしたいのか？{REST}
@@ -6609,7 +6609,7 @@
 38d820	core	It is a rude bauble, fit only for your kind.	お前らみたいな連中にしか似合わない、下品な飾り物だな{REST}
 38d820	core	Leave it to the besotted dullard to miss the finer points of discourse.	酔いどれの間抜けには、話の細かい妙味なんて分かりっこないな{REST}
 38d820	core	Let us strengthen our bonds in trade.	{REST}取引で絆を深めようじゃないか
-38d820	core	Let us trade!	取引させろ！{REST}
+38d820	core	Let us trade!	さあ、取引しよう！{REST}
 38d820	core	Let's make a deal!	{REST}取引しようぜ！
 38d820	core	My beasts of burden cannot possibly haul such a load.	うちの荷駄獣じゃ、こんな荷は到底運べないぜ{REST}
 38d820	core	My stones, are you giving me those?	{REST}俺の石を、お前はくれるつもりか？
@@ -6632,15 +6632,15 @@
 38d820	core	We are enchanted by your more ethical works.	お前たちのより倫理的な仕事に、すっかり魅了されてるんだ{REST}
 38d820	core	We love gifts.	贈り物は大好きだぜ{REST}
 38d820	core	We've come to trade.	取引しに来たんだ{REST}
-38d820	core	What do you offer in trade?	取引として何を差し出すんだ？{REST}
-38d820	core	What do you offer?	何を差し出すんだ？{REST}
+38d820	core	What do you offer in trade?	代わりに何を出してくれるんだ？{REST}
+38d820	core	What do you offer?	何をくれるんだ？{REST}
 38d820	core	What do you want?	何の用だ？{REST}
 38d820	core	Which of my goods do you desire?	俺の品物のどれが欲しいんだ？{REST}
 38d820	core	Yes, and trade we will!	{REST}ああ、取引しようじゃないか！
 38d820	core	You are too kind.	ずいぶん親切だな{REST}
 38d820	core	You see, I wish to trade.	見ての通り、取引がしたいんだよ{REST}
 38d820	core	You truly despise life, don't you?	お前は本当に命を軽んじてるんだな？{REST}
-38d820	core	You wish to make an offering to our leader?	うちの長に捧げ物をしたいってのか？{REST}
+38d820	core	You wish to make an offering to our leader?	うちの長に捧げ物をしたいのか？{REST}
 38d820	core	You wish to make an offering?	捧げ物をしたいのか？{REST}
 38d820	core	You'll need more goods to make this arrangement.	この取引を成立させるには、もっと品物が必要だぞ{REST}
 38d820	core	Your childish games have made me tired.	お前の子供じみた遊びには、もううんざりだ{REST}
@@ -31898,41 +31898,41 @@ e44340	core	making a breakthrough concerning {1}	{REST}{1}に関する突破口�
 e44340	core	making a friend	{REST}友人を作った
 e44340	core	making suggestions about work allocations	{REST}作業の割り当てについて提案した際に
 e44340	core	murdering somebody	{REST}誰かを殺害したこと
-e44340	core	near a  tastefully arranged {1}	{REST}近くにある趣味よく飾られた{1}
-e44340	core	near a completely sublime tastefully arranged {1}	{REST}近くにある完璧に見事で趣味よく飾られた{1}
-e44340	core	near a completely sublime {1}	{REST}近くにある完璧に見事な{1}
-e44340	core	near a fine tastefully arranged {1}	{REST}近くにある上質で趣味よく飾られた{1}
-e44340	core	near a fine {1}	{REST}近くにある上質な{1}
-e44340	core	near a splendid tastefully arranged {1}	{REST}近くにある見事で趣味よく飾られた{1}
-e44340	core	near a splendid {1}	{REST}近くにある見事な{1}
-e44340	core	near a very fine tastefully arranged {1}	{REST}近くにある非常に上質で趣味よく飾られた{1}
-e44340	core	near a very fine {1}	{REST}近くにある非常に上質な{1}
-e44340	core	near a wonderful tastefully arranged {1}	{REST}近くにある素晴らしく趣味よく飾られた{1}
-e44340	core	near a wonderful {1}	{REST}近くにある素晴らしい{1}
-e44340	core	near your own  tastefully arranged {1}	{REST}近くにある、あなたの趣味よく飾られた{1}
-e44340	core	near your own  {1}	{REST}近くにある、あなたの{1}
-e44340	core	near your own completely sublime tastefully arranged {1}	{REST}近くにある、あなたの完璧に見事で趣味よく飾られた{1}
-e44340	core	near your own completely sublime {1}	{REST}近くにある、あなたの完璧に見事な{1}
-e44340	core	near your own fine tastefully arranged {1}	{REST}近くにある、あなたの上質で趣味よく飾られた{1}
-e44340	core	near your own fine {1}	{REST}近くにある、あなたの上質な{1}
-e44340	core	near your own splendid tastefully arranged {1}	{REST}近くにある、あなたの見事で趣味よく飾られた{1}
-e44340	core	near your own splendid {1}	{REST}近くにある、あなたの見事な{1}
-e44340	core	near your own very fine tastefully arranged {1}	{REST}近くにある、あなたの非常に上質で趣味よく飾られた{1}
-e44340	core	near your own very fine {1}	{REST}近くにある、あなたの非常に上質な{1}
-e44340	core	near your own wonderful tastefully arranged {1}	{REST}近くにある、あなたの素晴らしく趣味よく飾られた{1}
-e44340	core	near your own wonderful {1}	{REST}近くにある、あなたの素晴らしい{1}
-e44340	core	near {1} own  tastefully arranged {2}	{REST}近くにある{1}自身の趣味よく飾られた{2}
-e44340	core	near {1} own  {2}	{REST}近くにある{1}自身の{2}
-e44340	core	near {1} own completely sublime tastefully arranged {2}	{REST}近くにある{1}自身の完璧に見事で趣味よく飾られた{2}
-e44340	core	near {1} own completely sublime {2}	{REST}近くにある{1}自身の完璧に見事な{2}
-e44340	core	near {1} own fine tastefully arranged {2}	{REST}近くにある{1}自身の上質で趣味よく飾られた{2}
-e44340	core	near {1} own fine {2}	{REST}近くにある{1}自身の上質な{2}
-e44340	core	near {1} own splendid tastefully arranged {2}	{REST}近くにある{1}自身の見事で趣味よく飾られた{2}
-e44340	core	near {1} own splendid {2}	{REST}近くにある{1}自身の見事な{2}
-e44340	core	near {1} own very fine tastefully arranged {2}	{REST}近くにある{1}自身の非常に上質で趣味よく飾られた{2}
-e44340	core	near {1} own very fine {2}	{REST}近くにある{1}自身の非常に上質な{2}
-e44340	core	near {1} own wonderful tastefully arranged {2}	{REST}近くにある{1}自身の素晴らしく趣味よく飾られた{2}
-e44340	core	near {1} own wonderful {2}	{REST}近くにある{1}自身の素晴らしい{2}
+e44340	core	near a  tastefully arranged {1}	{REST}趣味よく飾られた{1}の近くで
+e44340	core	near a completely sublime tastefully arranged {1}	{REST}完璧に見事で趣味よく飾られた{1}の近くで
+e44340	core	near a completely sublime {1}	{REST}完璧に見事な{1}の近くで
+e44340	core	near a fine tastefully arranged {1}	{REST}上質で趣味よく飾られた{1}の近くで
+e44340	core	near a fine {1}	{REST}上質な{1}の近くで
+e44340	core	near a splendid tastefully arranged {1}	{REST}見事で趣味よく飾られた{1}の近くで
+e44340	core	near a splendid {1}	{REST}見事な{1}の近くで
+e44340	core	near a very fine tastefully arranged {1}	{REST}非常に上質で趣味よく飾られた{1}の近くで
+e44340	core	near a very fine {1}	{REST}非常に上質な{1}の近くで
+e44340	core	near a wonderful tastefully arranged {1}	{REST}素晴らしく趣味よく飾られた{1}の近くで
+e44340	core	near a wonderful {1}	{REST}素晴らしい{1}の近くで
+e44340	core	near your own  tastefully arranged {1}	{REST}あなたの趣味よく飾られた{1}の近くで
+e44340	core	near your own  {1}	{REST}あなたの{1}の近くで
+e44340	core	near your own completely sublime tastefully arranged {1}	{REST}あなたの完璧に見事で趣味よく飾られた{1}の近くで
+e44340	core	near your own completely sublime {1}	{REST}あなたの完璧に見事な{1}の近くで
+e44340	core	near your own fine tastefully arranged {1}	{REST}あなたの上質で趣味よく飾られた{1}の近くで
+e44340	core	near your own fine {1}	{REST}あなたの上質な{1}の近くで
+e44340	core	near your own splendid tastefully arranged {1}	{REST}あなたの見事で趣味よく飾られた{1}の近くで
+e44340	core	near your own splendid {1}	{REST}あなたの見事な{1}の近くで
+e44340	core	near your own very fine tastefully arranged {1}	{REST}あなたの非常に上質で趣味よく飾られた{1}の近くで
+e44340	core	near your own very fine {1}	{REST}あなたの非常に上質な{1}の近くで
+e44340	core	near your own wonderful tastefully arranged {1}	{REST}あなたの素晴らしく趣味よく飾られた{1}の近くで
+e44340	core	near your own wonderful {1}	{REST}あなたの素晴らしい{1}の近くで
+e44340	core	near {1} own  tastefully arranged {2}	{REST}{1}自身の趣味よく飾られた{2}の近くで
+e44340	core	near {1} own  {2}	{REST}{1}自身の{2}の近くで
+e44340	core	near {1} own completely sublime tastefully arranged {2}	{REST}{1}自身の完璧に見事で趣味よく飾られた{2}の近くで
+e44340	core	near {1} own completely sublime {2}	{REST}{1}自身の完璧に見事な{2}の近くで
+e44340	core	near {1} own fine tastefully arranged {2}	{REST}{1}自身の上質で趣味よく飾られた{2}の近くで
+e44340	core	near {1} own fine {2}	{REST}{1}自身の上質な{2}の近くで
+e44340	core	near {1} own splendid tastefully arranged {2}	{REST}{1}自身の見事で趣味よく飾られた{2}の近くで
+e44340	core	near {1} own splendid {2}	{REST}{1}自身の見事な{2}の近くで
+e44340	core	near {1} own very fine tastefully arranged {2}	{REST}{1}自身の非常に上質で趣味よく飾られた{2}の近くで
+e44340	core	near {1} own very fine {2}	{REST}{1}自身の非常に上質な{2}の近くで
+e44340	core	near {1} own wonderful tastefully arranged {2}	{REST}{1}自身の素晴らしく趣味よく飾られた{2}の近くで
+e44340	core	near {1} own wonderful {2}	{REST}{1}自身の素晴らしい{2}の近くで
 e44340	core	no shirt	{REST}シャツを着ていない
 e44340	core	no shoes	{REST}靴を履いていない
 e44340	core	not having a tomb after gaining another year	{REST}1年を経ても墓がないこと

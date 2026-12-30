@@ -34,6 +34,8 @@ pub struct Offsets {
   pub tooltip_init_pattern: String,
   #[cfg(target_os = "windows")]
   pub add_tile_pattern: String,
+  #[cfg(target_os = "windows")]
+  pub addchar_pattern: String,
   // Linux search symbols
   #[cfg(target_os = "linux")]
   pub addst_symbol: String,
@@ -60,6 +62,9 @@ pub struct Offsets {
   pub gps_uccolor_offset: usize,
   pub gps_top_in_use_offset: usize,
   pub gps_dimx_offset: usize,
+  pub gps_texpos_work_order_buttons_offset: usize,
+  pub gps_texpos_dig_mode_buttons_offset: usize,
+  pub gps_screentexpos_interface_offset: usize,
   pub init_texpos_offset: usize,
   pub init_texpos_selected_offset: usize,
 }
@@ -93,6 +98,7 @@ impl Offsets {
           "PATTERN:WRAP_LINES" => offsets.wrap_lines_pattern = value,
           "PATTERN:TOOLTIP_INIT" => offsets.tooltip_init_pattern = value,
           "PATTERN:ADD_TILE" => offsets.add_tile_pattern = value,
+          "PATTERN:ADDCHAR" => offsets.addchar_pattern = value,
           "OFFSET:ENABLER:TEXTURES:WINDOWS" => offsets.enabler_textures_offset = parse_hex(&value)?,
           "OFFSET:RENDERER:SDL_RENDERER:WINDOWS" => offsets.renderer_sdl_renderer_offset = parse_hex(&value)?,
           "OFFSET:RENDERER:DISPX_Z:WINDOWS" => offsets.renderer_dispx_z_offset = parse_hex(&value)?,
@@ -101,6 +107,15 @@ impl Offsets {
           "OFFSET:GPS:UCCOLOR:WINDOWS" => offsets.gps_uccolor_offset = parse_hex(&value)?,
           "OFFSET:GPS:TOP_IN_USE:WINDOWS" => offsets.gps_top_in_use_offset = parse_hex(&value)?,
           "OFFSET:GPS:DIMX:WINDOWS" => offsets.gps_dimx_offset = parse_hex(&value)?,
+          "OFFSET:GPS:TEXPOS_WORK_ORDER_BUTTONS:WINDOWS" => {
+            offsets.gps_texpos_work_order_buttons_offset = parse_hex(&value)?
+          }
+          "OFFSET:GPS:TEXPOS_DIG_MODE_BUTTONS:WINDOWS" => {
+            offsets.gps_texpos_dig_mode_buttons_offset = parse_hex(&value)?
+          }
+          "OFFSET:GPS:SCREENTEXPOS_INTERFACE:WINDOWS" => {
+            offsets.gps_screentexpos_interface_offset = parse_hex(&value)?
+          }
           "OFFSET:INIT:TEXPOS:WINDOWS" => offsets.init_texpos_offset = parse_hex(&value)?,
           "OFFSET:INIT:TEXPOS_SELECTED:WINDOWS" => offsets.init_texpos_selected_offset = parse_hex(&value)?,
           _ => {}

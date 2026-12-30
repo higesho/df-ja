@@ -220,10 +220,37 @@ fn subject(s: &str) -> Option<String> {
   term(s).or_else(|| name(s))
 }
 
-/// 感情（"embarrassed" → 恥ずかしさを感じた）。感情の語は thoughts.tsv の文テンプレートにある
-fn feeling(s: &str, end: &str) -> Option<String> {
-  let ja = crate::sentence::SENTENCES.translate_text(&format!("She felt {}.", s.to_lowercase()))?;
-  Some(ja.strip_prefix("彼女は")?.strip_suffix("を感じた。").map(|e| format!("{e}{end}"))?).filter(|ja| fully_translated(ja))
+/// 感情の述語（"embarrassed" → 恥ずかしさを感じた）。感情の語は thoughts.tsv の文テンプレートにある。
+/// be は時制を表す動詞（"was" → 感じていた、"is" → 感じている、"felt" → 感じた）
+pub(crate) fn feeling(s: &str, be: &str) -> Option<String> {
+  let ja = crate::sentence::SENTENCES.translate_text(&format!("She {be} {}.", s.to_lowercase()))?;
+  Some(ja.strip_prefix("彼女は")?.strip_suffix('。')?.to_owned()).filter(|ja| fully_translated(ja))
+}
+
+/// 感情の語が訳文の中で占める部分（色を付けるため）。
+/// "suspicious" と「…、疑いを抱いていた。」→「疑い」。1字だけになる語は述語の幹（"愛を感じ"）を返す
+pub(crate) fn feeling_word(word: &str, ja: &str) -> Option<String> {
+  let predicate = feeling(word, "felt").or_else(|| {
+    // "raged" / "panics" のように、それだけで述語になる語
+    let ja = crate::sentence::SENTENCES.translate_text(&format!("She {}.", word.to_lowercase()))?;
+    Some(ja.strip_prefix("彼女は")?.strip_suffix('。')?.to_owned())
+  })?;
+  let ends: Vec<usize> = predicate.char_indices().map(|(i, c)| i + c.len_utf8()).collect();
+  let stem = ends.iter().rev().map(|&e| &predicate[..e]).find(|s| s.chars().count() > 1 && ja.contains(s))?;
+  let noun = stem.find(['を', 'に', 'が']).map(|p| &stem[..p]).filter(|n| n.chars().count() > 1);
+  Some(noun.unwrap_or(stem).to_owned())
+}
+
+/// きっかけの句を、感情の述語の前に置ける形にする（"雨に降られた" → "雨に降られたことに"）
+fn trigger(s: &str) -> Option<String> {
+  let ja = cause(s)?;
+  Some(if ja.ends_with(['た', 'だ']) {
+    format!("{ja}ことに")
+  } else if ja.ends_with("こと") {
+    format!("{ja}に")
+  } else {
+    ja
+  })
 }
 
 /// 感情のきっかけの句（"after a good meal"）
@@ -243,7 +270,10 @@ fn memory(s: &str) -> Option<String> {
   if let Some(base) = ja.strip_suffix("ことに") {
     return Some(format!("{base}こと"));
   }
-  for end in ["際", "後", "時"] {
+  if ja.ends_with("近くで") {
+    return Some(format!("{ja}のこと"));
+  }
+  for end in ["際", "後", "時", "最中", "とき"] {
     if let Some(base) = ja.strip_suffix(&format!("{end}に")).or_else(|| ja.strip_suffix(end)) {
       return Some(format!("{base}{end}のこと"));
     }
@@ -296,21 +326,41 @@ const SENTENCE_RULES: &[Rule] = &[
       Some(m) => format!("{}は", ja_term(m.as_str())?),
       None => String::new(),
     };
-    let end = match c.get(2).map(|m| m.as_str()) {
-      Some("was" | "were") => "を感じていた",
-      Some("is" | "are" | "feels" | "feel") => "を感じている",
-      _ => "を感じた",
+    let be = match c.get(2).map(|m| m.as_str()) {
+      Some("was" | "were") => "was",
+      Some("is" | "are" | "feels" | "feel") => "is",
+      _ => "felt",
     };
     let how = match &c[4] {
       "dwelling upon" => "思い返し",
       "remembering" => "思い出し",
       _ => "何度も思い返し",
     };
-    Some(format!("{who}{}を{how}、{}。", memory(&c[5])?, feeling(&c[3], end)?))
+    Some(format!("{who}{}を{how}、{}。", memory(&c[5])?, feeling(&c[3], be)?))
   }),
   // 記憶の欄は主語なしで書かれる（"Grumpy after sleeping without a proper room."）
   (r"^([A-Z][a-z-]+(?: [a-z]+)??) ((?:after|at|by|about|dining|sleeping|being|due|near) .+)\.$", |c| {
-    Some(format!("{}、{}。", cause(&c[2])?, feeling(&c[1], "を感じた")?))
+    Some(format!("{}、{}。", cause(&c[2])?, feeling(&c[1], "felt")?))
+  }),
+  // 感情ときっかけ（"He was suspicious near a fine door." / "She felt existential crisis after …"）
+  (r"^(He|She|It|They|You) (was|is|were|are|felt|feels|feel)(?: in)? ([a-z][a-z-]+) (.+)\.$", |c| {
+    let be = match &c[2] {
+      "was" | "were" => "was",
+      "felt" => "felt",
+      _ => "is",
+    };
+    let (feels, rest) = match feeling(&c[3], be) {
+      Some(ja) => (ja, c[4].to_owned()),
+      None => {
+        let (second, rest) = c[4].split_once(' ')?;
+        (feeling(&format!("{} {second}", &c[3]), be)?, rest.to_owned())
+      }
+    };
+    // 述語の形でないものは感情ではない（"She is currently more rude." の「現在」）
+    if !feels.ends_with(['る', 'た', 'だ']) {
+      return None;
+    }
+    Some(format!("{}は{}、{feels}。", ja_term(&c[1])?, trigger(&rest)?))
   }),
   (r"^This building has been claimed by (.+)\.$", |c| Some(format!("この建物は{}が占有している。", person(&c[1])?))),
   (r"^(.+) seems (.+)\.$", |c| {
@@ -367,7 +417,8 @@ const LABEL_RULES: &[Rule] = &[
   (r"^Needs (.+)$", |c| Some(format!("{}が必要", term(&c[1])?))),
   (r"^Amount of (.+?)(?: available is ?)?$", |c| Some(format!("在庫: {}", term(&c[1])?))),
   (r"^([^,]+), ([^,.]+)(\.?)$", |c| {
-    let who = name(&c[1])?;
+    // "55 Years Old, ♀" の年齢は人名ではない
+    let who = name(&c[1]).filter(|who| !who.contains(|ch: char| ch.is_ascii_digit()))?;
     who.contains(' ').then(|| Some(format!("{who}, {}{}", profession(&c[2])?, if c[3].is_empty() { "" } else { "。" })))?
   }),
   (r"^\[Requires (.+)\]$", |c| Some(format!("[{}が必要]", term(&c[1])?))),
@@ -396,6 +447,160 @@ fn cut(s: &str) -> Option<String> {
   }
 }
 
+/// 表（"ITEM:NOUN" など）に直接書いてある名前と訳。並び順なので前方一致で引ける
+fn names(kind: &str) -> Vec<(String, String)> {
+  let Some(tree) = super::lookup::TOP.get_lookup(kind) else {
+    return Vec::new();
+  };
+  let literal = tree.main.table.iter().filter(|(en, _)| !en.contains('{'));
+  literal.filter_map(|(en, found)| Some((en.clone(), found.matched.clone()?))).collect()
+}
+
+/// prefix で始まる名前
+fn starting<'a>(list: &'a [(String, String)], prefix: &str) -> Vec<&'a (String, String)> {
+  let start = list.partition_point(|(en, _)| en.as_str() < prefix);
+  list[start..].iter().take_while(|(en, _)| en.starts_with(prefix)).collect()
+}
+
+/// 幅に合わせて切られた製作の作業名（"Assemble bismuth bronze balli" → ビスマス青銅のバリスタの矢を組み立てる）。
+///
+/// 「動詞 + 素材 + 品物」の並びなので、切れた語を素材・品物の表から補う。1つに決まらない部分は「…」にする
+/// （切れた語をそのまま、または語の途中までで訳すと「黒のbを鍛造する」のような別の意味になる）
+pub(super) fn cut_job(stem: &str) -> Option<String> {
+  static ITEMS: OnceLock<Vec<(String, String)>> = OnceLock::new();
+  static MATERIALS: OnceLock<Vec<(String, String)>> = OnceLock::new();
+  let c = rx!(r"^((Forge|Make|Assemble) (pair of |two |three |four )?(large, serrated )?)([a-z].*)$").captures(stem)?;
+  let rest = &c[5];
+  if rest.contains('(') || rest.contains(" from ") {
+    return None;
+  }
+  let items = ITEMS.get_or_init(|| names("ITEM:NOUN"));
+  let materials = MATERIALS.get_or_init(|| names("MATERIAL"));
+  // 素材として読める、いちばん長い前半
+  let material = rest.char_indices().filter(|(_, ch)| *ch == ' ').map(|(i, _)| i).rev().find_map(|i| {
+    let ja = super::lookup::TOP.get_lookup("MATERIAL")?.get(&rest[..i])?;
+    Some((&rest[..i], &rest[i + 1..], ja))
+  });
+  // できあがる物の名前で、素材ではないもの
+  if material.as_ref().is_some_and(|(en, _, _)| matches!(*en, "quicklime" | "potash" | "pearlash" | "lye" | "charcoal" | "coke" | "ash" | "soap")) {
+    return None;
+  }
+  // "crystal glass block" は品物の名前に付く形なので、素材の候補には数えない
+  let longer: Vec<_> = starting(materials, rest).into_iter().filter(|(en, _)| !en.ends_with(" block")).collect();
+  let ends: Vec<_> = match &material {
+    Some((_, tail, _)) if !tail.is_empty() => {
+      starting(items, tail).into_iter().filter(|(en, _)| &c[2] != "Assemble" || en.starts_with("ballista arrow")).collect()
+    }
+    _ => Vec::new(),
+  };
+  let same = |list: &[&(String, String)]| list.first().is_some_and(|first| list.iter().all(|x| x.1 == first.1));
+  let what = match material {
+    // 素材も品物も決まった
+    Some((en, _, _)) if longer.is_empty() && same(&ends) => {
+      return job(&format!("{}{en} {}", &c[1], ends[0].0));
+    }
+    Some((_, _, ja)) if longer.is_empty() => format!("{ja}の…"),
+    _ if ends.is_empty() && same(&longer) => format!("{}の…", longer[0].1),
+    _ => "…".to_owned(),
+  };
+  let what = if c.get(4).is_some() { format!("大型の鋸状の{what}") } else { what };
+  let count = match c.get(3).map(|m| m.as_str()) {
+    Some("pair of ") => "一対",
+    Some("two ") => "2つ",
+    Some("three ") => "3つ",
+    Some("four ") => "4つ",
+    _ => "",
+  };
+  let verb = match &c[2] {
+    "Forge" => "鍛造する",
+    "Make" => "作る",
+    _ => "組み立てる",
+  };
+  Some(format!("{what}を{count}{verb}"))
+}
+
+/// "..." で切られた作業名・品物の名前。品物は後ろに品質などの記号が付くことがある（"+iron short sw...+"）
+pub(super) fn cut_name(string: &str) -> Option<String> {
+  let (stem, end) = string.rsplit_once("...")?;
+  if end.is_empty() {
+    return cut_job(stem).or_else(|| cut_item(stem));
+  }
+  let marks = end.chars().all(|ch| !ch.is_alphanumeric() && !ch.is_whitespace());
+  cut_item(stem).filter(|_| marks).map(|ja| ja + end)
+}
+
+/// 幅に合わせて切られた品物の名前（交易画面の "(black br" → (黒青銅の…）。素材から始まるものだけ。
+///
+/// 前に付く記号（よそから来た品の "("、品質の "+" "*" など）は残す
+pub(super) fn cut_item(stem: &str) -> Option<String> {
+  static ITEMS: OnceLock<Vec<(String, String)>> = OnceLock::new();
+  static MATERIALS: OnceLock<Vec<(String, String)>> = OnceLock::new();
+  let start = stem.find(|ch: char| ch.is_ascii_alphabetic())?;
+  let (mark, rest) = (&stem[..start], stem[start..].trim_end().to_lowercase());
+  if !mark.starts_with(['(', '-', '+', '*', '≡', '☼', '«']) || rest.len() < 4 {
+    return None;
+  }
+  let materials = MATERIALS.get_or_init(|| names("MATERIAL"));
+  let items = ITEMS.get_or_init(|| names("ITEM:NOUN"));
+  let material = |en: &str| super::lookup::TOP.get_lookup("MATERIAL")?.get(en);
+  let same = |list: &[&(String, String)]| list.first().is_some_and(|first| list.iter().all(|x| x.1 == first.1));
+  if let Some(ja) = material(&rest) {
+    // "bismuth" の続きは "bismuth bronze" かもしれない
+    let more = starting(materials, &format!("{rest} ")).iter().any(|(en, _)| !en.ends_with(" block"));
+    return Some(if more { format!("{mark}{ja}…") } else { format!("{mark}{ja}の…") });
+  }
+  let longer: Vec<_> = starting(materials, &rest).into_iter().filter(|(en, _)| !en.ends_with(" block")).collect();
+  if same(&longer) {
+    return Some(format!("{mark}{}の…", longer[0].1));
+  }
+  let (en, tail) = rest.char_indices().filter(|(_, ch)| *ch == ' ').rev().find_map(|(i, _)| {
+    material(&rest[..i]).map(|ja| (ja, &rest[i + 1..]))
+  })?;
+  let ends = starting(items, tail);
+  match ends.first() {
+    Some(first) if longer.is_empty() && same(&ends) => Some(format!("{mark}{en}の{}…", first.1)),
+    Some(_) if longer.is_empty() => Some(format!("{mark}{en}の…")),
+    _ => None,
+  }
+}
+
+/// 切れた作業名のうち、上の並びでないもの（"Weave cloth from pl"）。切れた語を落としながら引く
+pub(super) fn cut_job_tail(stem: &str) -> Option<String> {
+  let (mut head, _) = stem.trim_end().rsplit_once(' ')?;
+  if !rx!(r"^(?:Weave|Encrust|Decorate|Stud|Smelt|Melt|Extract|Process|Mill|Sew|Dye|Spin|Prepare|Construct|Bind|Press|Render|Collect|Cut) ").is_match(stem) {
+    return None;
+  }
+  while head.contains(' ') {
+    if let Some(ja) = job(head) {
+      return Some(format!("{ja}…"));
+    }
+    head = head.rsplit_once(' ')?.0;
+  }
+  None
+}
+
+/// 名前の後ろで切れた職業（"Nish Zasitnakas, expe"）。1つに決まるときだけ補う
+pub(super) fn cut_profession(tail: &str) -> Option<String> {
+  static TITLES: OnceLock<Vec<(String, String)>> = OnceLock::new();
+  if tail.len() < 3 {
+    return None;
+  }
+  let titles = TITLES.get_or_init(|| {
+    // 役職は人の呼び名の表に無いので足す
+    const POSITIONS: [&str; 9] = [
+      "expedition leader", "militia commander", "militia captain", "chief medical dwarf", "captain of the guard",
+      "manager", "bookkeeper", "broker", "sheriff",
+    ];
+    let mut titles = names("PERSON:TITLE");
+    titles.extend(POSITIONS.iter().filter_map(|en| Some(((*en).to_owned(), ja_term(en)?))));
+    titles.sort();
+    titles
+  });
+  let found = starting(titles, &tail.to_lowercase());
+  let first = found.first()?;
+  found.iter().all(|x| x.1 == first.1).then(|| first.1.clone())
+}
+
 /// "12th Limestone, 100" → 100年石灰岩の月12日
 fn date(s: &str) -> Option<String> {
   let (day, year) = s.rsplit_once(", ")?;
@@ -410,7 +615,7 @@ pub(super) fn exact(s: &str) -> Option<&'static str> {
   match s {
     "Date" => Some("日付"),        // 小文字の date は植物（デーツ）
     "Feet" => Some("足"),          // 小文字の feet は詩の音歩
-    "Patient" => Some("忍耐強い"), // 小文字の patient は感情
+    "patient" => Some("辛抱強い"), // 感情。大文字の Patient は性格（辞書にある）
     _ => None,
   }
 }

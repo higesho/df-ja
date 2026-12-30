@@ -14,6 +14,9 @@ pub static FIELDS: types::Offsets = {
     ("gps.uccolor", CONFIG.offsets.gps_uccolor_offset),
     ("gps.top_in_use", CONFIG.offsets.gps_top_in_use_offset),
     ("gps.dimx", CONFIG.offsets.gps_dimx_offset),
+    ("gps.texpos_work_order_buttons", CONFIG.offsets.gps_texpos_work_order_buttons_offset),
+    ("gps.texpos_dig_mode_buttons", CONFIG.offsets.gps_texpos_dig_mode_buttons_offset),
+    ("gps.screentexpos_interface", CONFIG.offsets.gps_screentexpos_interface_offset),
     ("init.texpos", CONFIG.offsets.init_texpos_offset),
     ("init.texpos_selected", CONFIG.offsets.init_texpos_selected_offset),
   ];
