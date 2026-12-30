@@ -218,6 +218,12 @@ pub fn utf8_text(word: usize) -> Option<String> {
   std::str::from_utf8(bytes).ok().map(|s| s.to_owned())
 }
 
+/// 英単語の一部として扱う字か。人名のアクセント付きの字（"Eshtân" の â）も英字と同じに扱う。
+/// ばらばらの単語にすると、名前の途中で切れて間隔が空いてしまう
+pub fn is_latin(ch: char) -> bool {
+  ch.is_ascii() || (ch.is_alphabetic() && (ch as u32) < 0x0250)
+}
+
 /// 訳文をゲームに渡す形にする: [..] のトークンと英数字の並びはそのまま、日本語は1文字ずつ空白で区切る
 fn split_for_game(text: &str) -> Vec<String> {
   let mut out: Vec<String> = Vec::new();
@@ -241,7 +247,7 @@ fn split_for_game(text: &str) -> Vec<String> {
       out.push(token);
     } else if ch.is_whitespace() {
       flush(&mut ascii, &mut out);
-    } else if ch.is_ascii() {
+    } else if is_latin(ch) {
       ascii.push(ch);
     } else {
       flush(&mut ascii, &mut out);
@@ -328,7 +334,12 @@ impl Paragraphs {
       if bytes.is_empty() || (only_ja && bytes.is_ascii()) {
         continue;
       }
-      let own = String::from_utf8_lossy(&bytes).into_owned();
+      // 英文のまま入っている単語はゲームの文字コード（CP437）なので、UTF-8 として読めない。
+      // 無理に読むと、人名の â や ô が「字形なし」の箱になる
+      let own = match std::str::from_utf8(&bytes) {
+        Ok(text) => text.to_owned(),
+        Err(_) => encodings::bytes_to_string(&bytes),
+      };
       self.words.insert(word, Word { bytes, own, display: None, gen });
       list.push((word, gen));
     }
@@ -443,7 +454,7 @@ impl Paragraphs {
       }
 
       let (text, is_ja) = match self.words.get(&word) {
-        Some(w) => (w.own.clone(), w.own.chars().any(|c| !c.is_ascii())),
+        Some(w) => (w.own.clone(), w.own.chars().any(|c| !is_latin(c))),
         None => (encodings::bytes_to_string(raw::cxxstring_as_bytes(word)), false),
       };
       if text.is_empty() {

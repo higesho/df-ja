@@ -1,0 +1,286 @@
+Brew drink from plant (5) has been completed.	「植物から酒を醸造する」（5）が完了した。
+Brew drink from plant (10) has been completed. x24	「植物から酒を醸造する」（10）が完了した。 x24
+Make rock cabinet (5) has been completed.	「岩のキャビネットを作る」（5）が完了した。
+Make rock coffer (5) has been completed.	「岩の小箱を作る」（5）が完了した。
+Make rock table (10) has been completed.	「岩のテーブルを作る」（10）が完了した。
+Make rock throne (10) has been completed.	「岩の玉座を作る」（10）が完了した。
+Make wooden barrel (3) has been completed.	「木製の樽を作る」（3）が完了した。
+Milk animal (10) has been completed.	「動物の乳を搾る」（10）が完了した。
+Make coke from bituminous coal (10) has been completed.	「瀝青炭からコークスを作る」（10）が完了した。
+Make rock blocks (10) has been completed.	「岩のブロックを作る」（10）が完了した。
+Make wooden bin (3) has been completed.	「木製の収納箱を作る」（3）が完了した。
+Brew drink from fruit (10) has been completed.	「果実から酒を醸造する」（10）が完了した。
+Make cloth shirt (18) has been completed.	「布のシャツを作る」（18）が完了した。
+Make bed (5) has been completed.	「ベッドを作る」（5）が完了した。
+Make cloth trousers (18) has been completed.	「布のズボンを作る」（18）が完了した。
+Make wooden bucket (5) has been completed.	「木製のバケツを作る」（5）が完了した。
+Process plants (10) has been completed.	「植物を加工」（10）が完了した。
+Cut gems (10) has been completed.	「宝石をカットする」（10）が完了した。
+Make wooden splint (2) has been completed.	「木製の添え木を作る」（2）が完了した。
+Make wooden crutch (2) has been completed.	「木製の松葉杖を作る」（2）が完了した。
+Make soap from tallow (5) has been completed.	「獣脂から石鹸を作る」（5）が完了した。
+Make lye (10) has been completed.	「灰汁を作る」（10）が完了した。
+Make ash (10) has been completed.	「灰を作る」（10）が完了した。
+Weave thread into cloth (10) has been completed.	「糸を布に織る」（10）が完了した。
+Make rock door (20) has been completed.	「岩の扉を作る」（20）が完了した。
+Make bone bracelet (10) has been completed.	「骨の腕輪を作る」（10）が完了した。
+Forge pair of steel high boots (3) has been completed.	「鋼のハイブーツを一対鍛造する」（3）が完了した。
+Forge pair of steel gauntlets (3) has been completed.	「鋼の篭手を一対鍛造する」（3）が完了した。
+Make pig iron bars (10) has been completed.	「銑鉄の延べ棒を作る」（10）が完了した。
+Forge steel breastplate (3) has been completed.	「鋼の胸当てを鍛造する」（3）が完了した。
+Forge steel helm (3) has been completed.	「鋼の兜を鍛造する」（3）が完了した。
+Forge steel leggings (3) has been completed.	「鋼のレギンスを鍛造する」（3）が完了した。
+Make steel bars (10) has been completed.	「鋼の延べ棒を作る」（10）が完了した。
+Make three rock mugs (20) has been completed.	「岩のマグを3つ作る」（20）が完了した。
+Prepare lavish meal (40) has been completed.	「豪華な食事を調理」（40）が完了した。
+Make rock mechanisms (5) has been completed.	「岩の仕掛けを作る」（5）が完了した。
+Make rock mechanisms (10) has been completed. x2	「岩の仕掛けを作る」（10）が完了した。 x2
+Make four microcline blocks (25) has been completed.	「微斜長石のブロックを4つ作る」（25）が完了した。
+Forge steel spear (7) has been completed.	「鋼の槍を鍛造する」（7）が完了した。
+Make rock earring (1) has been completed.	「岩の耳飾りを作る」（1）が完了した。
+Make charcoal (3) has been completed. x4	「木炭を作る」（3）が完了した。 x4
+You have struck petrified wood! x2	珪化木を掘り当てた！ x2
+You have struck green jade!	緑翡翠を掘り当てた！
+You have struck limonite!	褐鉄鉱を掘り当てた！
+You have struck marcasite!	白鉄鉱を掘り当てた！
+You have struck black opal!	ブラックオパールを掘り当てた！
+You have struck morion!	黒水晶を掘り当てた！
+You have struck magnetite!	磁鉄鉱を掘り当てた！
+You have struck jet!	黒玉を掘り当てた！
+You have struck pyrite!	黄鉄鉱を掘り当てた！
+You have struck bauxite!	ボーキサイトを掘り当てた！
+You have struck green tourmaline!	緑トルマリンを掘り当てた！
+You have struck brimstone!	硫黄を掘り当てた！
+You have struck turquoise!	ターコイズを掘り当てた！
+You have struck amethyst!	アメジストを掘り当てた！
+You have struck bloodstone!	ブラッドストーンを掘り当てた！
+You have struck microcline!	微斜長石を掘り当てた！
+You have struck hematite!	赤鉄鉱を掘り当てた！
+You have struck gray chalcedony!	灰玉髄を掘り当てた！
+You have struck white opal!	ホワイトオパールを掘り当てた！
+Thob Kovesttobul, Miner cancels Milk animal: No creature.	Thob Kovesttobul、鉱夫が「動物の乳を搾る」を取り消し:生き物がいない。
+Ast Tulonrigòth, Trader cancels Make bone bracelet: Needs unrotten bone body part. x3	Ast Tulonrigòth、商人が「骨の腕輪を作る」を取り消し:腐っていない骨の部位が必要。 x3
+Urist Kolaral, Poet cancels Prepare lavish meal: Needs unrotten cookable item. x2	Urist Kolaral、詩人が「豪華な食事を調理」を取り消し:腐っていない調理できる品物が必要。 x2
+Duli Gililan, Human Poet cancels Prepare lavish meal: Needs unrotten cookable item.	Duli Gililan、人間の詩人が「豪華な食事を調理」を取り消し:腐っていない調理できる品物が必要。
+Ûsbu Ronuxslaxu, Goblin Poet cancels Milk animal: No creature.	Ûsbu Ronuxslaxu、ゴブリンの詩人が「動物の乳を搾る」を取り消し:生き物がいない。
+Kel Ôsustkol, Poet cancels Brew drink from plant: Needs unrotten fermentable plant.	Kel Ôsustkol、詩人が「植物から酒を醸造する」を取り消し:腐っていない醸造できる植物が必要。
+Duli Gililan, Human Poet cancels Brew drink from plant: Needs unrotten fermentable plant.	Duli Gililan、人間の詩人が「植物から酒を醸造する」を取り消し:腐っていない醸造できる植物が必要。
+The Human Poet Atek Porebrarses has shared a few rumors.	人間の詩人のAtek Porebrarsesがいくつかの噂を聞かせてくれた。
+The Bard Lòr Tinöthmonom has shared many tales from beyond Chamberpointed.	吟遊詩人のLòr TinöthmonomがChamberpointedの外の話をたくさん聞かせてくれた。
+The Poet Aban Zegmistêm has shared a few rumors.	詩人のAban Zegmistêmがいくつかの噂を聞かせてくれた。
+The Poet Aban Zegmistêm has shared a rumor from abroad.	詩人のAban Zegmistêmがよその土地の噂を聞かせてくれた。
+Uvash Zonatöl, bookkeeper cancels Update stockpile records: Need office. x398	Uvash Zonatöl、簿記が「倉庫の記録を更新」を取り消し:執務室が必要。 x398
+Èzum Athellulâr, Stone Carver cancels Make cloth rope: Needs 1 unused plant cloth.	Èzum Athellulâr、石彫師が「布のロープを作る」を取り消し:未使用の植物布が1個必要。
+Kol Shorastkurik, expedition leader cancels Make cloth rope: Needs 1 unused plant cloth. x2	Kol Shorastkurik、遠征隊長が「布のロープを作る」を取り消し:未使用の植物布が1個必要。 x2
+Uzol Eshtânlogem, sheriff cancels Shear animal: No creature. x2	Uzol Eshtânlogem、保安官が「動物の毛を刈る」を取り消し:生き物がいない。 x2
+Fikod Ônamlogem, Bone Doctor cancels Make pig iron bars: Needs 1 refined coal.	Fikod Ônamlogem、骨接ぎ医が「銑鉄の延べ棒を作る」を取り消し:精製した石炭が1個必要。
+Tulon Ubbulimush, Peasant cancels Brew drink from fruit: Needs unrotten fermentable leaf or fruit.	Tulon Ubbulimush、田舎者が「果実から酒を醸造する」を取り消し:腐っていない醸造できる葉か実が必要。
+Melbil Mengistam, Trapper cancels Brew drink from fruit: Needs unrotten fermentable leaf or fruit. x2	Melbil Mengistam、罠師が「果実から酒を醸造する」を取り消し:腐っていない醸造できる葉か実が必要。 x2
+Cilob Lorbamzon, Miner cancels Process plant to bag: Needs unrotten bag-processable plant.	Cilob Lorbamzon、鉱夫が「植物を加工して袋に詰める」を取り消し:腐っていない袋に加工できる植物が必要。
+Shem Nilmoglesh, Beekeeper cancels Make steel bars: Needs 1 refined coal.	Shem Nilmoglesh、養蜂家が「鋼の延べ棒を作る」を取り消し:精製した石炭が1個必要。
+Udib Bukèturdim, Blacksmith cancels Forge large, serrated copper disc: Needs refined coal.	Udib Bukèturdim、鍛冶師が「大型の鋸状の銅の円盤を鍛造する」を取り消し:精製した石炭が必要。
+Degël Ònulsamam, Bard is visiting.	Degël Ònulsamam、吟遊詩人が訪れている。
+Athel Thedakdodók, Prophet is visiting.	Athel Thedakdodók、預言者が訪れている。
+Ònul Dodókgemesh has improved a ≡«≡green glass weapon rack≡»≡ masterfully!	Ònul Dodókgemeshが≡«≡緑ガラスの武器立て≡»≡に見事な装飾を施した！
+Lòr Udibulzest has created a masterpiece ☼shale door☼!	Lòr Udibulzestが傑作の☼頁岩の扉☼を作り上げた！
+Lokum Rithigath has created a masterpiece ☼large, serrated copper disc☼!	Lokum Rithigathが傑作の☼大型の鋸状の銅の円盤☼を作り上げた！
+Lokum Toliskûbuk has created a masterpiece ☼feather wood bed☼! x2	Lokum Toliskûbukが傑作の☼フェザーツリー材のベッド☼を作り上げた！ x2
+Lòr Udibulzest has created a masterpiece ☼jet coffer☼!	Lòr Udibulzestが傑作の☼黒玉の小箱☼を作り上げた！
+After a polite discussion with local rivals, Erib Breachattics has claimed the position of king of The Tenacious Chamber.	地元の対抗者との穏やかな話し合いの末、Erib BreachatticsがThe Tenacious Chamberの国王の地位に就いた。
+Erib Ùstendok, king has mandated the construction of certain goods.	Erib Ùstendok、国王が特定の品物の製作を命じた。
+Erib Ùstendok, king has imposed a ban on certain exports.	Erib Ùstendok、国王が特定の品物の輸出を禁じた。
+Date "12th Limestone, 100"	日付「100年石灰岩の月12日」
+Date	日付
+Battle forks	戦闘フォーク
+Billhooks	ビルフック
+Curved pikes	曲刃のパイク
+Glaives	グレイブ
+Jagged blades	ぎざ刃の剣
+Large daggers	大型の短剣
+Sickles	鎌
+Slings	投石紐
+Slingshots	パチンコ
+Staff slings	投石杖
+Staffs	杖
+Thin bows	細身の弓
+Thin maces	細身のメイス
+Threshing flails	脱穀用の殻竿
+Tridents	三叉槍
+Aquamarines	アクアマリン
+Dyed	染色済
+Feet	足
+Cut gems	カット宝石
+Elevation -2	標高 -2
+Elevation -12	標高 -12
+Elevation 20	標高 20
+Routine:Staggered training	日課:時差訓練
+Routine:Off duty	日課:非番
+Routine:Constant training	日課:常時訓練
+Routine:Ready	日課:準備完了
+Click to configure civilian alert	クリックで民間人への警報を設定
+Click to configure	クリックで設定
+civilian alert	民間人への警報
+Activate civilian alert	民間人への警報を出す
+This building has been claimed by Momuz Kûbuklogem, Blacksmith.	この建物はMomuz Kûbuklogem、鍛冶師が占有している。
+This building has been claimed by	This building has been claimed by
+Momuz Kûbuklogem, Blacksmith.	Momuz Kûbuklogem, 鍛冶師。
+Momuz Kûbuklogem keeps muttering Misteshkad Duthtish Nunùr...	Momuz Kûbuklogemは「Misteshkad Duthtish Nunùr…」と呟き続けている
+Momuz Kûbuklogem	Momuz Kûbuklogem
+keeps muttering	はこう呟き続けている:
+Misteshkad Duthtish Nunùr...	Misteshkad Duthtish Nunùr...
+Momuz Kûbuklogem, Blacksmith has created Misteshkad Duthtish Nunùr, a magnetite figurine of Mistêm Palacethunders!	Momuz Kûbuklogem、鍛冶師がMistêm Palacethundersの姿をした磁鉄鉱の小像「Misteshkad Duthtish Nunùr」を作り上げた！
+She offers it to Ash.	彼女はそれをAshに捧げた。
+She offers it to the Ash.	彼女はそれをAshに捧げた。
+Tulon Ubbulimush, Peasant has created Eribthalal Asàskebösh, a green glass statue of dwarves!	Tulon Ubbulimush、田舎者がドワーフの姿をした緑ガラスの彫像「Eribthalal Asàskebösh」を作り上げた！
+Tulon Ubbulimush, Peasant has created Eribthalal Asàskebösh, a green glass statue!	Tulon Ubbulimush、田舎者が緑ガラスの彫像「Eribthalal Asàskebösh」を作り上げた！
+She claims it as a family heirloom in the name of the ancestor Shem Hammersavage.	彼女はそれを、先祖のShem Hammersavageの名において家宝とした。
+This is a green glass statue of dwarves.	これはドワーフの姿をした緑ガラスの彫像だ。
+In green glass Statue	緑ガラスの彫像にある
+Click a tile to place the Wall.	壁を置くタイルをクリックしてください。
+The item is a masterfully designed image of dwarves in green glass by Tulon Ubbulimush.  The dwarves are laboring.  The artwork relates to the foundation of The Image of Dots by The Year-End of The Quakes of Insight in the early spring of 100.	この品は、Tulon Ubbulimushが緑ガラスで作った、見事な出来栄えのドワーフの像だ。ドワーフは働いている。この作品は、100年の初春にThe Year-End of The Quakes of InsightがThe Image of Dotsを創設したことにまつわるものだ。
+cushion prase opal cabochons	クッションカボションのプレーズオパール
+(custard-apple wood bin <#9>)	(カスタードアップル材の収納箱 <#9>)
+≡Bar/Block Bin (date palm wood) <#32>≡	≡延べ棒/ブロックの収納箱（ナツメヤシ材） <#32>≡
+Contains 10 items	品物10個入り
+two-humped camel soap (28%)	フタコブラクダの石鹸 (28%)
+-Finished Goods Bin (apple wood) <#1>-	-完成品の収納箱（リンゴ材） <#1>-
+Contains 17 items	品物17個入り
++Gem Bin (apple wood) <#10>+	+宝石の収納箱（リンゴ材） <#10>+
++apple wood bin <#1>+	+リンゴ材の収納箱 <#1>+
+apple wood bin <#25>	リンゴ材の収納箱 <#25>
++Leather Bin (apple wood) <#23>+	+革の収納箱（リンゴ材） <#23>+
+*Weapon Bin (apple wood) <#26>*	*武器の収納箱（リンゴ材） <#26>*
+Bar/Block Bin (apple wood) <#21>	延べ棒/ブロックの収納箱（リンゴ材） <#21>
+Bar/Block Bin (hazel wood)	延べ棒/ブロックの収納箱（ハシバミ材）
+Rough-hewn Bituminous Coal Wall	粗掘りの瀝青炭の壁
+Rough-hewn Shale Wall	粗掘りの頁岩の壁
+Rough Sandy Clay Block Up Stair	荒削りの砂質粘土のブロックの上り階段
+Sandy Clay Block Up Stair	砂質粘土のブロックの上り階段
+Rough-hewn Sandy Clay Up Stair	粗掘りの砂質粘土の上り階段
+Refined coal	精製した石炭
+Microcline Block Wall	微斜長石のブロックの壁
+Unrotten extract-bearing plant plant	腐っていないエキスの取れる植物
+Unrotten extract-bearing plant	腐っていないエキスの取れる植物
+Empty glass flask	空のガラスのフラスコ
+[Requires Unrotten fermentable leaf or fruit]	［腐っていない醸造できる葉か実が必要］
+[Requires Honey-containing item]	［蜂蜜入りの品物が必要］
+5 thieving or mischievous creatures	盗みや悪さをする生物 5体
+1 petition outstanding	未対応の請願 1件
+2 petitions outstanding	未対応の請願 2件
+1 group of citizens is stranded	取り残された住民 1組
+2 groups of citizens are stranded	取り残された住民 2組
+This is limonite.	これは褐鉄鉱だ。
+This is magnetite.	これは磁鉄鉱だ。
+This is bituminous coal.	これは瀝青炭だ。
+This is coke.	これはコークスだ。
+This is some limonite.	これは褐鉄鉱だ。
+This is a limonite.	これは褐鉄鉱だ。
+Ore of iron	鉄の鉱石
+Making furniture	家具の製作
+Building	建築物
+This is a chromite-bound codex.  The written portion consists of a 25 page essay entitled The Denial: Problems And Solutions, authored by Onol Zefonavuz.  It concerns the denial of apprenticeship of the dwarf Onol Fountainmined under the dwarf Solon Northbronze in Suntuft in the midsummer of 84.	これはクロム鉄鉱装丁の写本だ。文章の部分は、Onol Zefonavuzが著した25ページの随筆「The Denial: Problems And Solutions」だ。84年の盛夏、SuntuftでドワーフのOnol FountainminedがドワーフのSolon Northbronzeへの弟子入りを断られたことを扱っている。
+In -Finished Goods Bin (apple ...	-完成品の収納箱…
+In -Finished Goods Bin (apple wood) <#1>-	-完成品の収納箱（リンゴ材） <#1>-にある
+Engraved on the wall is an image of a lentil plant by Zuglar Adasrakust.	壁には、Zuglar Adasrakustによるレンズ豆の絵が彫られている。
+Needs traction bench	牽引台が必要
+ - make at a workshop first	 - 先に工房で作ってください
+No access to traction bench	牽引台に近づけない
+Needs armor stand	鎧立てが必要
+Needs bed	ベッドが必要
+No access to bed	ベッドに近づけない
+The hillocks of Frillcoal, a half day's travel to the east, looks to your thriving economy for its future prosperity and has been incorporated into The Image of Dots.	東へ半日の旅程の距離にある小丘Frillcoalは、栄えるあなたの要塞の経済に将来の繁栄を託し、The Image of Dotsに組み入れられた。
+rotten prepared mule spleen roast [11]	腐った調理済みのラバの脾臓のロースト [11]
+rotten prepared mule spleen ro...	腐った調理済みのラバの脾臓…
+rotten prickle berry roast [11]	腐ったプリクルベリーのロースト [11]
+rotten prepared mule eye roast...	腐った調理済みのラバの目玉…
+salmon, ♂ roast [9]	サケのロースト（♂） [9]
+brook lamprey, ♀ roast [7]	スナヤツメのロースト（♀） [7]
+raw perch, ♂	生のパーチ（♂）
+Prepared Food Barrel (maple) <#8>	調理済み食品の樽（カエデ） <#8>
+This is a Prepared Food Barrel (maple) <#8>.	これは調理済み食品の樽（カエデ） <#8>だ。
+Farmers guild	農家ギルド
+Rangers guild	レンジャーギルド
+Patient	忍耐強い
+patient	患者
+She was blissful dining in a fantastic dining room.	彼女はすばらしい食堂で食事をした際に、幸福を感じていた。
+She was blissful remembering dining in a fantastic dining room.	彼女はすばらしい食堂で食事をした際のことを思い出し、幸福を感じていた。
+She was blissful remembering sleeping in a very good bedroom.	彼女はとても良い寝室で眠った際のことを思い出し、幸福を感じていた。
+Embarrassed dwelling upon the lack of chairs.	椅子の不足を思い返し、恥ずかしさを感じた。
+Satisfied remembering creating an artifact.	アーティファクトを作った際のことを思い出し、満足を感じた。
+Enjoyment remembering playing with a toy axe.	おもちゃの斧で遊んでいる際のことを思い出し、楽しみを感じた。
+Creator of Kiddirtost	Kiddirtostの作者
+Pray to Aval	Avalに祈る
+(Rusty)	(なまり)
+She likes to keep things practical, without delving too deeply into the abstract.	彼女は抽象的なことに深入りせず、実際的なものを好む。
+She tends to consider what others think of her.	彼女は他人が自分をどう思うかを気にしがちだ。
+She is currently more shameless.	彼女は今、より恥知らずな状態だ。
+She is brave in the face of imminent danger.	彼女は差し迫った危険にも勇敢に立ち向かう。
+She is currently more fearless.	彼女は今、より恐れを知らない状態だ。
+She can easily fall in love or develop positive sentiments, and she is troubled by this because she holds romance in low regard.	彼女は簡単に恋に落ちたり、好意的な感情を抱いたりする。ただ、恋愛を軽んじているため、そのことに悩んでいる。
+She is currently more rude.	彼女は今、より無礼な状態だ。
+She is currently more confident.	彼女は今、より自信に満ちた状態だ。
+She is currently less private.	彼女は今、より人目を気にしない状態だ。
+She is currently more thoughtless.	彼女は今、より考えなしな状態だ。
+round yellow jasper cabochons	ラウンドカボションの黄碧玉
+point cut sapphires	ポイントカットのサファイア
+oval cut sapphires	オーバルカットのサファイア
+oval green jade cabochons	オーバルカボションの緑翡翠
+round brilliant cut sapphires	ラウンドブリリアントカットのサファイア
+oval prase opal cabochons	オーバルカボションのプレーズオパール
+oval sapphire cabochons	オーバルカボションのサファイア
+round smoky quartz cabochons	ラウンドカボションの煙水晶
+radiant cut sapphires	ラディアントカットのサファイア
+rose cut sapphires	ローズカットのサファイア
+cushion sapphire cabochons	クッションカボションのサファイア
+Contains 22 items	品物22個入り
+Sporro Aggungnisam, Human Merchant	Sporro Aggungnisam, 人間の商人
+Sporro seems very happy about the trading.	Sporroは取引にとても満足しているようだ。
+Oddom seems ecstatic with the trading.	Oddomは取引に大喜びのようだ。
+Championquests is a great treasure.  We respect that this is no mere trade.	Championquestsはすばらしい宝です。これが単なる取引ではないことを、私たちは承知しています。
+select items inside bin	収納箱の中の品物を選ぶ
+collapse/expand bin	収納箱を閉じる/開く
+≡large oval sardonyx cabochon≡	≡大きなオーバルカボションの紅縞瑪瑙≡
+-mule skull totem-	-ラバの頭蓋骨のトーテム-
+-mule hoof figurine of giant monarch butterflies-	-巨大オオカバマダラの姿をしたラバの蹄の小像-
+Amount of drink	在庫: 飲み物
+Amount of	在庫:
+available is	の数が
+less than	未満
+Plant	植物
+Abaca tree plant	アバカの木
+Acacia plant	アカシア
+Alder plant	ハンノキ
+Alfalfa plant	アルファルファ
+Almond tree plant	アーモンドの木
+Apple tree plant	リンゴの木
+Apricot tree plant	アンズの木
+Arrow bamboo plant	ヤダケ
+Artichoke plant	アーティチョーク
+Ash plant	トネリコ
+Asparagus plant	アスパラガス
+Avocado tree plant	アボカドの木
+Baby toes succulent plant	五十鈴玉
+Bambara groundnut plant flower	バンバラマメの花
+Bambara groundnut plant leaf	バンバラマメの葉
+Sandstone Crafts	砂岩の工芸品
+Siltstone Crafts	シルト岩の工芸品
+Mudstone Crafts	泥岩の工芸品
+Shale Crafts	頁岩の工芸品
+Rock Salt Crafts	岩塩の工芸品
+Limestone Crafts	石灰岩の工芸品
+Conglomerate Crafts	礫岩の工芸品
+Dolomite Crafts	苦灰岩の工芸品
+Chert Crafts	チャートの工芸品
+Chalk Crafts	白亜の工芸品
+Granite Crafts	花崗岩の工芸品
+Diorite Crafts	閃緑岩の工芸品
+Gabbro Crafts	斑糲岩の工芸品
+Quartzite Crafts	珪岩の工芸品
+Slate Crafts	粘板岩の工芸品
+Phyllite Crafts	千枚岩の工芸品
+Select by value	価値で選ぶ
+Aton Eshtânsust: Let's discuss what we are willing to offer for your craftsdwarfship.	Aton Eshtânsust「あなたがたの職人技に、こちらが何を出せるかを話し合いましょう」
+Let's discuss what we are willing to offer for your craftsdwarfship.	あなたがたの職人技に、こちらが何を出せるかを話し合いましょう。
+The baroness Zuglar Adasrakust of Frillcoal meets with the Elf diplomat Tosace Mimalerathè	Frillcoalの女男爵のZuglar Adasrakustがエルフの外交官のTosace Mimalerathèと会談する。
+Tosace Mimalerathè: You have disrespected the trees in this area, but this is what we have come to expect from your stunted kind.	Tosace Mimalerathè「あなたがたはこの地の木々を敬わなかった。だが、背の低い種族のすることだ、そんなものだろうと思っている」
+You have disrespected the trees in this area, but this is what we have come to expect from your stunted kind.	あなたがたはこの地の木々を敬わなかった。だが、背の低い種族のすることだ、そんなものだろうと思っている。

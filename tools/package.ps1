@@ -31,8 +31,26 @@ if ($Build) {
   Write-Host "ビルドします…（版: $Version）"
   # 画面の左下に出る版の文字列。付けないと「開発版」になる
   $env:HOOK_VERSION = $Version
-  Push-Location (Join-Path $root 'engine');      cargo build --release; if ($LASTEXITCODE) { throw 'engine のビルドに失敗' };      Pop-Location
-  Push-Location (Join-Path $root 'chainloader'); cargo build --release; if ($LASTEXITCODE) { throw 'chainloader のビルドに失敗' }; Pop-Location
+  # ビルドした PC のフォルダ名（ユーザー名を含む）が DLL に残らないように、中立な名前に置き換える。
+  # 後ろに書いたものほど優先される。パスに空白があってもよいように、区切りが 0x1f の変数で渡す
+  $cargoHome  = if ($env:CARGO_HOME)  { $env:CARGO_HOME }  else { Join-Path $env:USERPROFILE '.cargo' }
+  $rustupHome = if ($env:RUSTUP_HOME) { $env:RUSTUP_HOME } else { Join-Path $env:USERPROFILE '.rustup' }
+  $remap = @(
+    "--remap-path-prefix=$($env:USERPROFILE)=home",
+    "--remap-path-prefix=$rustupHome=rustup",
+    "--remap-path-prefix=$cargoHome=cargo",
+    "--remap-path-prefix=$root=dfint-ja"
+  )
+  $before = $env:CARGO_ENCODED_RUSTFLAGS
+  try {
+    # この変数を使うと engine\.cargo\config.toml の rustflags は読まれないので、同じ指定をここにも書く
+    $env:CARGO_ENCODED_RUSTFLAGS = (@('-L', 'native=lib') + $remap) -join [char]0x1f
+    Push-Location (Join-Path $root 'engine');      cargo build --release; if ($LASTEXITCODE) { throw 'engine のビルドに失敗' };      Pop-Location
+    $env:CARGO_ENCODED_RUSTFLAGS = $remap -join [char]0x1f
+    Push-Location (Join-Path $root 'chainloader'); cargo build --release; if ($LASTEXITCODE) { throw 'chainloader のビルドに失敗' }; Pop-Location
+  } finally {
+    $env:CARGO_ENCODED_RUSTFLAGS = $before
+  }
   Push-Location $root; python -I -X utf8 tools\build.py; if ($LASTEXITCODE) { throw 'tools\build.py に失敗' }; Pop-Location
 }
 

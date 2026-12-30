@@ -75,7 +75,20 @@ fn wrapped(a: &str, b: &str) -> bool {
   a.ends_with(' ') || b.trim_start().starts_with(|c: char| c.is_ascii_lowercase())
 }
 
+/// 流れに入れる行か。ゲームの英文は、人名のアクセント付きの字や品物の印（☼ など）を含むことがある。
+/// 日本語を含む行は、すでに訳したものなので入れない
+pub(super) fn is_source(s: &str) -> bool {
+  s.chars().all(|c| (c as u32) < 0x2e80)
+}
+
+/// 文章の1行目になりうるか。ゲームは人名の頭の ù などを大文字にしない
+fn starts_sentence(s: &str) -> bool {
+  s.starts_with(|c: char| c.is_ascii_uppercase() || (!c.is_ascii() && c.is_alphabetic()))
+}
+
 fn ends_sentence(s: &str) -> bool {
+  // 同じ通知がまとめられると、文末の後ろに回数が付く（"… has been completed. x24"）
+  let s = super::phrases::split_repeat(s).map_or(s, |(body, _)| body);
   s.trim_end().ends_with(['.', '!', '?'])
 }
 
@@ -245,8 +258,15 @@ impl Flow {
     // 1行だけのものは、ふだんの訳の手順ですでに試している
     for start in 0..n - 1 {
       let part = &lines[start..];
-      // 空白で終わらない行が途中にあれば、別々に描かれた文（一覧の各行など）なのでつながない
+      // 空白で終わらない行が途中にあれば、別々に描かれた文（一覧の各行など）なのでつながない。
+      // ただし、つなぐと決まった形の通知になるものは、人名の途中で折り返されたものとしてつなぐ
       if part.windows(2).any(|w| !wrapped(w[0], w[1])) {
+        if ends && !part[..part.len() - 1].iter().any(|l| ends_sentence(l)) {
+          if let Some(ja) = super::phrases::joined(join(part).trim()) {
+            result = Some((start, ja));
+            break;
+          }
+        }
         continue;
       }
       let joined = join(part);
@@ -255,7 +275,7 @@ impl Flow {
         .or_else(|| super::lookup_term(&part.iter().map(|l| l.trim()).collect::<Vec<_>>().join(" ")));
       if ends && text.len() >= 12 {
         prose = true;
-        if found.is_none() && part[0].starts_with(|c: char| c.is_ascii_uppercase()) {
+        if found.is_none() && starts_sentence(part[0]) {
           found = crate::sentence::SENTENCES.translate_text(text).filter(|ja| super::fully_translated(ja));
         }
       }
@@ -288,7 +308,7 @@ impl Flow {
     }
     for start in 0..n - 1 {
       let part = &lines[start..];
-      if !part[0].starts_with(|c: char| c.is_ascii_uppercase())
+      if !starts_sentence(part[0])
         || part.windows(2).any(|w| !wrapped(w[0], w[1]))
         || !greedy(part)
       {

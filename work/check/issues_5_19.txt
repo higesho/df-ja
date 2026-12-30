@@ -1,0 +1,286 @@
+Brew drink from plant (5) has been completed.
+Brew drink from plant (10) has been completed. x24
+Make rock cabinet (5) has been completed.
+Make rock coffer (5) has been completed.
+Make rock table (10) has been completed.
+Make rock throne (10) has been completed.
+Make wooden barrel (3) has been completed.
+Milk animal (10) has been completed.
+Make coke from bituminous coal (10) has been completed.
+Make rock blocks (10) has been completed.
+Make wooden bin (3) has been completed.
+Brew drink from fruit (10) has been completed.
+Make cloth shirt (18) has been completed.
+Make bed (5) has been completed.
+Make cloth trousers (18) has been completed.
+Make wooden bucket (5) has been completed.
+Process plants (10) has been completed.
+Cut gems (10) has been completed.
+Make wooden splint (2) has been completed.
+Make wooden crutch (2) has been completed.
+Make soap from tallow (5) has been completed.
+Make lye (10) has been completed.
+Make ash (10) has been completed.
+Weave thread into cloth (10) has been completed.
+Make rock door (20) has been completed.
+Make bone bracelet (10) has been completed.
+Forge pair of steel high boots (3) has been completed.
+Forge pair of steel gauntlets (3) has been completed.
+Make pig iron bars (10) has been completed.
+Forge steel breastplate (3) has been completed.
+Forge steel helm (3) has been completed.
+Forge steel leggings (3) has been completed.
+Make steel bars (10) has been completed.
+Make three rock mugs (20) has been completed.
+Prepare lavish meal (40) has been completed.
+Make rock mechanisms (5) has been completed.
+Make rock mechanisms (10) has been completed. x2
+Make four microcline blocks (25) has been completed.
+Forge steel spear (7) has been completed.
+Make rock earring (1) has been completed.
+Make charcoal (3) has been completed. x4
+You have struck petrified wood! x2
+You have struck green jade!
+You have struck limonite!
+You have struck marcasite!
+You have struck black opal!
+You have struck morion!
+You have struck magnetite!
+You have struck jet!
+You have struck pyrite!
+You have struck bauxite!
+You have struck green tourmaline!
+You have struck brimstone!
+You have struck turquoise!
+You have struck amethyst!
+You have struck bloodstone!
+You have struck microcline!
+You have struck hematite!
+You have struck gray chalcedony!
+You have struck white opal!
+Thob Kovesttobul, Miner cancels Milk animal: No creature.
+Ast Tulonrigòth, Trader cancels Make bone bracelet: Needs unrotten bone body part. x3
+Urist Kolaral, Poet cancels Prepare lavish meal: Needs unrotten cookable item. x2
+Duli Gililan, Human Poet cancels Prepare lavish meal: Needs unrotten cookable item.
+Ûsbu Ronuxslaxu, Goblin Poet cancels Milk animal: No creature.
+Kel Ôsustkol, Poet cancels Brew drink from plant: Needs unrotten fermentable plant.
+Duli Gililan, Human Poet cancels Brew drink from plant: Needs unrotten fermentable plant.
+The Human Poet Atek Porebrarses has shared a few rumors.
+The Bard Lòr Tinöthmonom has shared many tales from beyond Chamberpointed.
+The Poet Aban Zegmistêm has shared a few rumors.
+The Poet Aban Zegmistêm has shared a rumor from abroad.
+Uvash Zonatöl, bookkeeper cancels Update stockpile records: Need office. x398
+Èzum Athellulâr, Stone Carver cancels Make cloth rope: Needs 1 unused plant cloth.
+Kol Shorastkurik, expedition leader cancels Make cloth rope: Needs 1 unused plant cloth. x2
+Uzol Eshtânlogem, sheriff cancels Shear animal: No creature. x2
+Fikod Ônamlogem, Bone Doctor cancels Make pig iron bars: Needs 1 refined coal.
+Tulon Ubbulimush, Peasant cancels Brew drink from fruit: Needs unrotten fermentable leaf or fruit.
+Melbil Mengistam, Trapper cancels Brew drink from fruit: Needs unrotten fermentable leaf or fruit. x2
+Cilob Lorbamzon, Miner cancels Process plant to bag: Needs unrotten bag-processable plant.
+Shem Nilmoglesh, Beekeeper cancels Make steel bars: Needs 1 refined coal.
+Udib Bukèturdim, Blacksmith cancels Forge large, serrated copper disc: Needs refined coal.
+Degël Ònulsamam, Bard is visiting.
+Athel Thedakdodók, Prophet is visiting.
+Ònul Dodókgemesh has improved a ≡«≡green glass weapon rack≡»≡ masterfully!
+Lòr Udibulzest has created a masterpiece ☼shale door☼!
+Lokum Rithigath has created a masterpiece ☼large, serrated copper disc☼!
+Lokum Toliskûbuk has created a masterpiece ☼feather wood bed☼! x2
+Lòr Udibulzest has created a masterpiece ☼jet coffer☼!
+After a polite discussion with local rivals, Erib Breachattics has claimed the position of king of The Tenacious Chamber.
+Erib Ùstendok, king has mandated the construction of certain goods.
+Erib Ùstendok, king has imposed a ban on certain exports.
+Date "12th Limestone, 100"
+Date
+Battle forks
+Billhooks
+Curved pikes
+Glaives
+Jagged blades
+Large daggers
+Sickles
+Slings
+Slingshots
+Staff slings
+Staffs
+Thin bows
+Thin maces
+Threshing flails
+Tridents
+Aquamarines
+Dyed
+Feet
+Cut gems
+Elevation -2
+Elevation -12
+Elevation 20
+Routine:Staggered training
+Routine:Off duty
+Routine:Constant training
+Routine:Ready
+Click to configure civilian alert
+Click to configure
+civilian alert
+Activate civilian alert
+This building has been claimed by Momuz Kûbuklogem, Blacksmith.
+This building has been claimed by
+Momuz Kûbuklogem, Blacksmith.
+Momuz Kûbuklogem keeps muttering Misteshkad Duthtish Nunùr...
+Momuz Kûbuklogem
+keeps muttering
+Misteshkad Duthtish Nunùr...
+Momuz Kûbuklogem, Blacksmith has created Misteshkad Duthtish Nunùr, a magnetite figurine of Mistêm Palacethunders!
+She offers it to Ash.
+She offers it to the Ash.
+Tulon Ubbulimush, Peasant has created Eribthalal Asàskebösh, a green glass statue of dwarves!
+Tulon Ubbulimush, Peasant has created Eribthalal Asàskebösh, a green glass statue!
+She claims it as a family heirloom in the name of the ancestor Shem Hammersavage.
+This is a green glass statue of dwarves.
+In green glass Statue
+Click a tile to place the Wall.
+The item is a masterfully designed image of dwarves in green glass by Tulon Ubbulimush.  The dwarves are laboring.  The artwork relates to the foundation of The Image of Dots by The Year-End of The Quakes of Insight in the early spring of 100.
+cushion prase opal cabochons
+(custard-apple wood bin <#9>)
+≡Bar/Block Bin (date palm wood) <#32>≡
+Contains 10 items
+two-humped camel soap (28%)
+-Finished Goods Bin (apple wood) <#1>-
+Contains 17 items
++Gem Bin (apple wood) <#10>+
++apple wood bin <#1>+
+apple wood bin <#25>
++Leather Bin (apple wood) <#23>+
+*Weapon Bin (apple wood) <#26>*
+Bar/Block Bin (apple wood) <#21>
+Bar/Block Bin (hazel wood)
+Rough-hewn Bituminous Coal Wall
+Rough-hewn Shale Wall
+Rough Sandy Clay Block Up Stair
+Sandy Clay Block Up Stair
+Rough-hewn Sandy Clay Up Stair
+Refined coal
+Microcline Block Wall
+Unrotten extract-bearing plant plant
+Unrotten extract-bearing plant
+Empty glass flask
+[Requires Unrotten fermentable leaf or fruit]
+[Requires Honey-containing item]
+5 thieving or mischievous creatures
+1 petition outstanding
+2 petitions outstanding
+1 group of citizens is stranded
+2 groups of citizens are stranded
+This is limonite.
+This is magnetite.
+This is bituminous coal.
+This is coke.
+This is some limonite.
+This is a limonite.
+Ore of iron
+Making furniture
+Building
+This is a chromite-bound codex.  The written portion consists of a 25 page essay entitled The Denial: Problems And Solutions, authored by Onol Zefonavuz.  It concerns the denial of apprenticeship of the dwarf Onol Fountainmined under the dwarf Solon Northbronze in Suntuft in the midsummer of 84.
+In -Finished Goods Bin (apple ...
+In -Finished Goods Bin (apple wood) <#1>-
+Engraved on the wall is an image of a lentil plant by Zuglar Adasrakust.
+Needs traction bench
+ - make at a workshop first
+No access to traction bench
+Needs armor stand
+Needs bed
+No access to bed
+The hillocks of Frillcoal, a half day's travel to the east, looks to your thriving economy for its future prosperity and has been incorporated into The Image of Dots.
+rotten prepared mule spleen roast [11]
+rotten prepared mule spleen ro...
+rotten prickle berry roast [11]
+rotten prepared mule eye roast...
+salmon, ♂ roast [9]
+brook lamprey, ♀ roast [7]
+raw perch, ♂
+Prepared Food Barrel (maple) <#8>
+This is a Prepared Food Barrel (maple) <#8>.
+Farmers guild
+Rangers guild
+Patient
+patient
+She was blissful dining in a fantastic dining room.
+She was blissful remembering dining in a fantastic dining room.
+She was blissful remembering sleeping in a very good bedroom.
+Embarrassed dwelling upon the lack of chairs.
+Satisfied remembering creating an artifact.
+Enjoyment remembering playing with a toy axe.
+Creator of Kiddirtost
+Pray to Aval
+(Rusty)
+She likes to keep things practical, without delving too deeply into the abstract.
+She tends to consider what others think of her.
+She is currently more shameless.
+She is brave in the face of imminent danger.
+She is currently more fearless.
+She can easily fall in love or develop positive sentiments, and she is troubled by this because she holds romance in low regard.
+She is currently more rude.
+She is currently more confident.
+She is currently less private.
+She is currently more thoughtless.
+round yellow jasper cabochons
+point cut sapphires
+oval cut sapphires
+oval green jade cabochons
+round brilliant cut sapphires
+oval prase opal cabochons
+oval sapphire cabochons
+round smoky quartz cabochons
+radiant cut sapphires
+rose cut sapphires
+cushion sapphire cabochons
+Contains 22 items
+Sporro Aggungnisam, Human Merchant
+Sporro seems very happy about the trading.
+Oddom seems ecstatic with the trading.
+Championquests is a great treasure.  We respect that this is no mere trade.
+select items inside bin
+collapse/expand bin
+≡large oval sardonyx cabochon≡
+-mule skull totem-
+-mule hoof figurine of giant monarch butterflies-
+Amount of drink
+Amount of
+available is
+less than
+Plant
+Abaca tree plant
+Acacia plant
+Alder plant
+Alfalfa plant
+Almond tree plant
+Apple tree plant
+Apricot tree plant
+Arrow bamboo plant
+Artichoke plant
+Ash plant
+Asparagus plant
+Avocado tree plant
+Baby toes succulent plant
+Bambara groundnut plant flower
+Bambara groundnut plant leaf
+Sandstone Crafts
+Siltstone Crafts
+Mudstone Crafts
+Shale Crafts
+Rock Salt Crafts
+Limestone Crafts
+Conglomerate Crafts
+Dolomite Crafts
+Chert Crafts
+Chalk Crafts
+Granite Crafts
+Diorite Crafts
+Gabbro Crafts
+Quartzite Crafts
+Slate Crafts
+Phyllite Crafts
+Select by value
+Aton Eshtânsust: Let's discuss what we are willing to offer for your craftsdwarfship.
+Let's discuss what we are willing to offer for your craftsdwarfship.
+The baroness Zuglar Adasrakust of Frillcoal meets with the Elf diplomat Tosace Mimalerathè
+Tosace Mimalerathè: You have disrespected the trees in this area, but this is what we have come to expect from your stunted kind.
+You have disrespected the trees in this area, but this is what we have come to expect from your stunted kind.

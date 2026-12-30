@@ -70,7 +70,7 @@ pub fn wrap_mixed(text: &str, width: i32) -> Vec<String> {
   let mut word: Option<(usize, u32)> = None;
   for ch in text.chars() {
     let w = encodings::char_width_in_pixels(ch);
-    let in_word = ch.is_ascii_alphanumeric() || ch == '\'' || ch == '-';
+    let in_word = (ch.is_alphanumeric() && paragraph::is_latin(ch)) || ch == '\'' || ch == '-';
     if !in_word {
       word = None;
     } else if word.is_none() {

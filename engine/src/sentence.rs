@@ -566,6 +566,10 @@ impl Sentences {
         return ja;
       }
     }
+    // 印や管理番号、材料の条件の付いた品物の名前
+    if let Some(ja) = crate::translator::phrases::term(t) {
+      return ja;
+    }
     weak.unwrap_or_else(|| t.to_owned())
   }
 
@@ -875,6 +879,10 @@ impl Sentences {
     if self.cores.is_empty() || !text.contains(' ') {
       return None;
     }
+    // 同じ通知がまとめられたときの回数（" x24"）は外して訳し、後ろに戻す
+    if let Some((body, count)) = crate::translator::phrases::split_repeat(text) {
+      return self.translate_text(body).map(|ja| format!("{ja}{count}"));
+    }
     // 戦闘の文の " and the injured part …" / " and the severed part …" は ", the …" に直す。
     // 武器の後ろが ", 傷の列挙" の形だけになり、文テンプレートの差し込みが " and " の位置を取り違えない
     if text.contains(" and the injured part ") || text.contains(" and the severed part ") {
@@ -967,6 +975,12 @@ impl Sentences {
       for m in sent.find_iter(&protected) {
         let s_owned = m.as_str().replace('\u{1}', ".");
         let s = s_owned.as_str();
+        // 部品の種類が決まっている通知は、形で見分けて訳す（文テンプレートは部品の種類を区別しないため）
+        if let Some(ja) = crate::translator::phrases::sentence(s) {
+          out.push_str(&ja);
+          any = true;
+          continue;
+        }
         let found = match split_season(s.trim()) {
           Some((plain, year, season)) => self
             .translate_one_full(&plain, 0, true)

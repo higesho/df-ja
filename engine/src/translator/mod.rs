@@ -6,6 +6,7 @@ use crate::offsets::VERSION;
 mod data;
 mod lookup;
 mod flow;
+pub(crate) mod phrases;
 mod wrapper;
 
 mod default;
@@ -47,6 +48,13 @@ pub struct Translator {
   flows: HashMap<String, flow::Flow>,
   // この描画で行が来た呼び出し元（描画の終わりに行の並びを区切る）
   live: Vec<String>,
+  // 文字の入力欄（検索など）を描く呼び出し元と、いま打たれている文字
+  typed: HashMap<String, String>,
+}
+
+/// いま打っている文字か（1〜2文字の打ち足し・消し戻しは、カーソルが点くまで待たずに同じ欄とみなす）
+fn is_typing(typed: &str, string: &str) -> bool {
+  typed.len().abs_diff(string.len()) <= 2 && (typed.starts_with(string) || string.starts_with(typed))
 }
 
 /// 訳に英語の文が残っていないか（小文字の英単語が3文字以上で残っていれば、訳せていない文があるとみなす）
@@ -104,6 +112,19 @@ impl Translator {
     if string.starts_with("FPS: ") {
       return (string, 0);
     }
+    // 入力欄は、点滅するカーソル「_」を付けた文字と付けない文字を、同じ呼び出し元から交互に描く。
+    // 利用者が打った文字なので訳さない（検索欄の "plan" が「計画」になっていた）
+    if func != "dfhack" && (string.ends_with('_') || !self.typed.is_empty()) {
+      let caller = bt.split('/').next().unwrap_or("");
+      let text = string.strip_suffix('_').unwrap_or(string);
+      if string.ends_with('_') && !caller.is_empty() || self.typed.get(caller).is_some_and(|typed| is_typing(typed, text)) {
+        // 打つたびに追いかける（カーソルが消えている間に何文字か打たれてもよいように）
+        if self.typed.get(caller).map(String::as_str) != Some(text) {
+          self.typed.insert(caller.to_owned(), text.to_owned());
+        }
+        return (string, 0);
+      }
+    }
     if string != VERSION.as_str() && string.chars().find(|ch| ch.is_alphabetic()).is_none() {
       return (string, 0);
     }
@@ -132,9 +153,9 @@ impl Translator {
 
     // ゲームが自分で折り返して1行ずつ描く文章は、組み立て直した訳の行を返す。
     // 折り返した文章を描くと分かった呼び出し元では、訳がキャッシュ済みの行も含めて、すべての行を順に流れへ入れる
-    // （「, 」で区切った部品と、日本語などを含む行は対象にしない）
+    // （「, 」で区切った部品と、日本語を含む行は対象にしない）
     let mut fed = false;
-    if self.depth == 0 && string.is_ascii() {
+    if self.depth == 0 && flow::is_source(string) {
       let caller = bt.split('/').next().unwrap_or("");
       let mut hit = None;
       if let Some(flow) = self.flows.get_mut(caller).filter(|flow| flow.armed) {
@@ -179,6 +200,8 @@ impl Translator {
         (translated, 0)
       } else if let Some(translated) = data::CONTEXT.get(caller, lower_string) {
         (translated.to_owned(), 0)
+      } else if let Some(translated) = phrases::exact(string) {
+        (translated.to_owned(), 0)
       } else if let Some(translated) = data::USER.get(lower_string) {
         (translated.to_owned(), 0)
       } else if let Some(translated) = default::get(string) {
@@ -216,6 +239,8 @@ impl Translator {
         (translated, 0)
       } else if let Some(translated) = self.translate_tree_prefix(func, string, bt) {
         (translated, 0)
+      } else if let Some(translated) = phrases::label(string) {
+        (translated, 0)
       } else {
         if string.contains(", ") {
           // 区切りごとに訳す。英語のまま残る部品が人名などでなければ、英語と日本語が混ざるので使わない
@@ -237,8 +262,8 @@ impl Translator {
       };
 
       // 折り返された行は、一部の語だけ訳せてしまうこともある（"freedom.  All " → "freedom.すべて"）ので、訳せた行も含めてつなぎ直す。
-      // ただし日本語などを含む行は対象にしない
-      if self.depth == 0 && string.is_ascii() && !fed && !caller.is_empty() {
+      // ただし日本語を含む行は対象にしない
+      if self.depth == 0 && flow::is_source(string) && !fed && !caller.is_empty() {
         let flow = self.flows.entry(caller.to_owned()).or_default();
         flow.push_new(caller, string);
         // ここで折り返した文章を描くと分かったら、この描画の終わりから行の並びを区切り始める
@@ -367,7 +392,7 @@ fn translate_titled_name(string: &str) -> Option<String> {
     if !words[k..].iter().all(name_like) {
       continue;
     }
-    if let Some(title) = lookup_term(&words[..k].join(" ")) {
+    if let Some(title) = phrases::profession(&words[..k].join(" ")) {
       if !title.is_ascii() {
         return Some(format!("{title}の{}", words[k..].join(" ")));
       }
@@ -554,7 +579,7 @@ fn translate_person_label(string: &str) -> Option<String> {
   if !looks_like_name(name) {
     return None;
   }
-  let profession_ja = lookup_term(profession).filter(|ja| !ja.is_ascii())?;
+  let profession_ja = phrases::profession(profession)?;
   Some(format!("{name}、{profession_ja}"))
 }
 
@@ -641,4 +666,19 @@ fn lookup_numbered(string: &str) -> Option<String> {
   }
   out.push_str(rest);
   Some(out)
+}
+
+#[cfg(test)]
+mod typed_tests {
+  use super::is_typing;
+
+  #[test]
+  fn typing() {
+    assert!(is_typing("plan", "plan"));
+    assert!(is_typing("pla", "plan"));
+    assert!(is_typing("plan", "pl"));
+    assert!(!is_typing("plan", "Plans"));
+    assert!(!is_typing("pl", "planter"));
+    assert!(!is_typing("Eat", "No job"));
+  }
 }

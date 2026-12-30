@@ -183,7 +183,7 @@ Autumn has come.	秋が来ました。
 A human caravan from Iclopesor has arrived.  Overall trade sentiments are terrible.	Iclopesorからの人間のキャラバンが到着した。交易の雰囲気は全体として最悪だ。
 The outpost liaison Datan Mörulamud from Zasit Vudthar has arrived.	Zasit Vudtharの前哨地連絡官Datan Mörulamudが到着した。
 The merchants need a trade depot to unload their goods.	商人が荷物を降ろすには交易所が必要です。
-Stray Yak Cow (Tame) has given birth to a yak calf.	Stray Yak Cow (Tame)がヤクの子を産んだ。
+Stray Yak Cow (Tame) has given birth to a yak calf.	野良ヤク（雌）（飼い慣らされた）がヤクの子を産んだ。
 An animal has grown to become a Stray Reindeer Bull.	動物が成長して野良トナカイ（雄）になった。
 The merchants from Iclopesor will be leaving soon.	Iclopesorの商人たちはまもなく発つ。
 The merchants from Zasit Vudthar will be leaving soon.	Zasit Vudtharの商人たちはまもなく発つ。
@@ -192,7 +192,7 @@ The merchants from Iclopesor have embarked on their journey.	Iclopesorの商人�
 The merchants from Zasit Vudthar have embarked on their journey.	Zasit Vudtharの商人たちは帰路についた。
 A caravan from Zasit Vudthar has arrived.  Overall trade sentiments are lukewarm.	Zasit Vudtharからのキャラバンが到着した。交易の雰囲気は全体として生ぬるい。
 A elven caravan from Ola Cili has arrived.  Overall trade sentiments are cautious.	Ola Ciliからのエルフのキャラバンが到着した。交易の雰囲気は全体として慎重だ。
-Asob Saziratol, Stray Cat (Tame) has adopted Ingish Atulstâkud, Woodcrafter.	Asob Saziratol, Stray Cat (Tame)がIngish Atulstâkud、木工職人になついた。
+Asob Saziratol, Stray Cat (Tame) has adopted Ingish Atulstâkud, Woodcrafter.	Asob Saziratol、野良猫（飼い慣らされた）がIngish Atulstâkud、木工職人になついた。
 A snow storm has come.	吹雪がやって来た。
 Winter is upon you.	冬が訪れました。
 The merchants from Ola Cili will be leaving soon.	Ola Ciliの商人たちはまもなく発つ。
@@ -204,7 +204,7 @@ Merchants have arrived and are unloading their goods.	商人が到着し、荷�
 Kivish Asënkodor "Graveldawn", Metalsmith is taken by a fey mood!	Kivish Asënkodor "Graveldawn"、鍛冶屋は妖精の気分に囚われた！
 Kivish Asënkodor has claimed a Metalsmith's Forge.	Kivish Asënkodorが鍛冶場を占有した。
 Kivish Asënkodor has begun a mysterious construction!	Kivish Asënkodorが謎めいた建造を始めた！
-Kivish Asënkodor, Metalsmith has created Enolrilem, a copper door!  He claims it as a family heirloom.	Kivish Asënkodor、鍛冶屋が銅の扉のEnolrilemを作り上げた！彼はそれを家宝として主張した。
+Kivish Asënkodor, Metalsmith has created Enolrilem, a copper door!  He claims it as a family heirloom.	Kivish Asënkodor、鍛冶屋が銅の扉「Enolrilem」を作り上げた！彼はそれを家宝として主張した。
 Kivish Asënkodor has become a Blacksmith.	Kivish Asënkodorは鍛冶師になった。
 Chair	椅子
 Bed	ベッド

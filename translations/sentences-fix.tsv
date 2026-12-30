@@ -2376,3 +2376,9 @@ manual	core	The rules of the form are applied by choreographers to produce indiv
 manual	core	Click a tile to place the {1}	{1}を置くタイルをクリックしてください
 manual	core	Click a tile to be a corner of the {1}	{1}の角になるタイルをクリックしてください
 manual	core	Click a tile to be one end of the {1}	{1}の端になるタイルをクリックしてください
+manual	core	He is currently {1}.	彼は今、{1}状態だ。
+manual	core	She is currently {1}.	彼女は今、{1}状態だ。
+manual	core	It is currently {1}.	それは今、{1}状態だ。
+manual	core	They are currently {1}.	彼らは今、{1}状態だ。
+manual	core	The {1} are laboring.	{1}は働いている。
+manual	core	The {1} is laboring.	{1}は働いている。

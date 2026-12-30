@@ -415,7 +415,7 @@ Stockpiles	倉庫
 Stockpiles (3 of 8)	倉庫（3/8）
 Woodcutting	伐採
 Woodcutting (4 of 8)	伐採（4/8）
-Building	建物
+Building	建築物
 Building (5 of 8)	建築（5/8）
 Information sheets	情報画面
 Information sheets (6 of 8)	情報シート（6/8）

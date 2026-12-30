@@ -1,0 +1,64 @@
+This building has	この建物は次の者が
+been claimed by	占有している:
+Momuz Kûbuklogem, Blacksmith.	Momuz Kûbuklogem, 鍛冶師。
+=====	
+This building has	この建物はMomuz Kûbuklogem、鍛冶
+been claimed by	師が占有している。
+Momuz Kûbuklogem, Blacksmith.	
+=====	
+This building has been	This building has been
+claimed by Momuz	claimed by Momuz
+Kûbuklogem, Blacksmith.	Kûbuklogem, Blacksmith.
+=====	
+This building has been	この建物はMomuz 
+claimed by Momuz	Kûbuklogem、鍛冶師が占有し
+Kûbuklogem, Blacksmith.	ている。
+=====	
+This building has been claimed by Momuz Kûbuklogem,	This building has been claimed by Momuz Kûbuklogem,
+Blacksmith.	Blacksmith.
+=====	
+This building has been claimed by Momuz Kûbuklogem,	この建物はMomuz Kûbuklogem、鍛冶師が占有している。
+Blacksmith.	
+=====	
+Momuz Kûbuklogem	Momuz Kûbuklogem
+keeps muttering	はこう呟き続けている:
+Misteshkad Duthtish Nunùr...	Misteshkad Duthtish Nunùr...
+=====	
+Momuz Kûbuklogem	Momuz Kûbuklogemは「
+keeps muttering	Misteshkad Duthtish Nunùr…」
+Misteshkad Duthtish Nunùr...	と呟き続けている
+=====	
+Momuz Kûbuklogem keeps	Momuz Kûbuklogem keeps
+muttering Misteshkad	muttering Misteshkad
+Duthtish Nunùr...	Duthtish Nunùr...
+=====	
+Momuz Kûbuklogem keeps	Momuz Kûbuklogemは「
+muttering Misteshkad	Misteshkad Duthtish 
+Duthtish Nunùr...	Nunùr…」と呟き続けている
+=====	
+The Human Poet Atek	人間のPoet Atek
+Porebrarses has shared a few	Porebrarses has shared a few
+rumors.	rumors.
+=====	
+The Human Poet Atek	人間の詩人のAtek Porebrarsesがい
+Porebrarses has shared a few	くつかの噂を聞かせてくれた。
+rumors.	
+=====	
+Kol Shorastkurik, expedition leader cancels Make	Kol Shorastkurik, expedition leader cancels Make
+cloth rope: Needs 1 unused plant cloth. x2	cloth rope: Needs 1 unused plant cloth. x2
+=====	
+Kol Shorastkurik, expedition leader cancels Make	Kol Shorastkurik、遠征隊長が「布のロープを作る」を取り消し:
+cloth rope: Needs 1 unused plant cloth. x2	未使用の植物布が1個必要。 x2
+=====	
+Make bed (5) has been completed.	「ベッドを作る」（5）が完了した。
+Make rock table (10) has been completed.	「岩のテーブルを作る」（10）が完了した。
+=====	
+Make bed (5) has been completed.	「ベッドを作る」（5）が完了した。
+Make rock table (10) has been completed.	「岩のテーブルを作る」（10）が完了した。
+=====	
+Box	箱
+Bucket	バケツ
+=====	
+Box	箱
+Bucket	バケツ
+=====	

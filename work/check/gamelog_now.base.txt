@@ -169,7 +169,7 @@ There is nothing to catch in the northwestern swamps.	北西の湿地には獲�
 [C:7:0:1]A Dwarven Outpost:[C:7:0:0]  You have arrived.  After a journey from the Mountainhomes into the forbidding wilderness beyond, your harsh trek has finally ended.  Your party of seven is to make an outpost for the glory of all of Thumsigun.  [B]There are almost no supplies left, but with stout labor comes sustenance.  Whether by bolt, plow or hook, provide for your dwarves.  You are expecting a supply caravan just before winter entombs you, but it is Spring now.  Enough time to delve secure lodgings, ere the jaguars get hungry. [B]A new chapter of dwarven history begins here at this place, Gikutinod, "Dabblegate".  [C:2:0:1]Strike the earth![C:7:0:0]	[C:7:0:1]ドワーフの前哨地：[C:7:0:0]一行は到着しました。山の故郷からの長い旅路を経て、その先の厳しい荒野に踏み入った過酷な道のりは、ついに終わりました。あなたたち7人の一行は、Thumsigun全体の栄光のために前哨地を築くのだ。[B]物資はほとんど残っていませんが、力強い労働によって糧は得られます。矢でも、鋤でも、釣り針でも、ドワーフたちを養いましょう。冬に閉ざされる直前に補給のキャラバンが到着する予定ですが、今は春です。ジャガーが腹を空かせる前に、安全な住まいを掘り進める時間は十分にあります。[B]ここGikutinod「Dabblegate」で、ドワーフの歴史の新たな章が幕を開けます。[C:2:0:1]大地を穿て！[C:7:0:0]
 Reg Monangkeskal "Drillshot", Woodworker is taken by a fey mood!	Reg Monangkeskal "Drillshot"、木工職人は妖精の気分に囚われた！
 Merchants have arrived and are unloading their goods.	商人が到着し、荷を降ろしています。
-Stray Yak Cow (Tame) has given birth to a yak calf.	Stray Yak Cow (Tame)がヤクの子を産んだ。
+Stray Yak Cow (Tame) has given birth to a yak calf.	野良ヤク（雌）（飼い慣らされた）がヤクの子を産んだ。
 An animal has grown to become a Stray Reindeer Bull.	動物が成長して野良トナカイ（雄）になった。
 The merchants from Zasit Vudthar will be leaving soon.	Zasit Vudtharの商人たちはまもなく発つ。
 The merchants from Zasit Vudthar have embarked on their journey.	Zasit Vudtharの商人たちは帰路についた。
@@ -620,13 +620,13 @@ An animal has grown to become a Stray Cat.	動物が成長して野良猫にな�
 Ral Gusgashathel, Shearer cancels Give water: No water source.	Ral Gusgashathel、毛刈り職人が「水を与える」を取り消し:水源がない。
 Olon Ungòbcatten, Engraver cancels Give water: No water source.	Olon Ungòbcatten、彫刻師が「水を与える」を取り消し:水源がない。
 Ingish Atulstâkud, Woodcrafter cancels Give water: No water source.	Ingish Atulstâkud、木工職人が「水を与える」を取り消し:水源がない。
-ùshrir Letmosidräth, Dwarven Child cancels Give water: No water source.	ùshrir Letmosidräth, Dwarven Childが「水を与える」を取り消し:水源がない。
+ùshrir Letmosidräth, Dwarven Child cancels Give water: No water source.	ùshrir Letmosidräth、ドワーフの子供が「水を与える」を取り消し:水源がない。
 Kadol Idèrith, Miner cancels Give water: No water source.	Kadol Idèrith、鉱夫が「水を与える」を取り消し:水源がない。
 Lorbam Bomrekmostib, Stonecrafter cancels Give water: No water source.	Lorbam Bomrekmostib、石細工師が「水を与える」を取り消し:水源がない。
 Olon Ungòbcatten, Engraver cancels Give water: Need empty bucket.	Olon Ungòbcatten、彫刻師が「水を与える」を取り消し:空のバケツが必要。
 Ral Gusgashathel, Shearer has been found dead, dehydrated.	Ral Gusgashathel、毛刈り職人は脱水死体で発見された。
 Olon Ungòbcatten, Engraver has been found dead, dehydrated.	Olon Ungòbcatten、彫刻師は脱水死体で発見された。
-ùshrir Eturthob, Mason cancels Give water: No water source.	ùshrir Eturthob, Masonが「水を与える」を取り消し:水源がない。
+ùshrir Eturthob, Mason cancels Give water: No water source.	ùshrir Eturthob、石工が「水を与える」を取り消し:水源がない。
 Ingish Atulstâkud, Woodcrafter has been found dead, dehydrated.	Ingish Atulstâkud、木工職人は脱水死体で発見された。
 Kadol Idèrith, Miner has been found dead, dehydrated.	Kadol Idèrith、鉱夫は脱水死体で発見された。
 Imush Melbilsulus, Miner has been found dead, dehydrated.	Imush Melbilsulus、鉱夫は脱水死体で発見された。
@@ -872,7 +872,7 @@ The miner pulls on the embedded (iron pick).	鉱夫は突き刺さった(鉄の�
 The miner gains possession of the (iron pick).	鉱夫は(鉄のつるはし)を手にした。
 The engraver punches the kea in the head with her right hand and the injured part explodes into gore!	彫刻師は右手でケアの頭を殴った（負傷した部位が血肉となって飛び散った）！
 A elven caravan from Ola Cili has arrived.  Overall trade sentiments are cautious.	Ola Ciliからのエルフのキャラバンが到着した。交易の雰囲気は全体として慎重だ。
-Asob Saziratol, Stray Cat (Tame) has adopted Ingish Atulstâkud, Woodcrafter.	Asob Saziratol, Stray Cat (Tame)がIngish Atulstâkud、木工職人になついた。
+Asob Saziratol, Stray Cat (Tame) has adopted Ingish Atulstâkud, Woodcrafter.	Asob Saziratol、野良猫（飼い慣らされた）がIngish Atulstâkud、木工職人になついた。
 The merchants from Ola Cili will be leaving soon.	Ola Ciliの商人たちはまもなく発つ。
 The merchants from Ola Cili have embarked on their journey.	Ola Ciliの商人たちは帰路についた。
 Imush Melbilsulus, Miner cancels Construct building: Needs 3 building material non-economic items.	Imush Melbilsulus、鉱夫が「建物を建設」を取り消し:建材になる品物が3個必要。
@@ -880,6 +880,6 @@ The dwarves were unable to complete the Trade Depot.	ドワーフたちは交易
 Kivish Asënkodor "Graveldawn", Metalsmith is taken by a fey mood!	Kivish Asënkodor "Graveldawn"、鍛冶屋は妖精の気分に囚われた！
 Kivish Asënkodor has claimed a Metalsmith's Forge.	Kivish Asënkodorが鍛冶場を占有した。
 Kivish Asënkodor has begun a mysterious construction!	Kivish Asënkodorが謎めいた建造を始めた！
-Kivish Asënkodor, Metalsmith has created Enolrilem, a copper door!  He claims it as a family heirloom.	Kivish Asënkodor、鍛冶屋が銅の扉のEnolrilemを作り上げた！彼はそれを家宝として主張した。
+Kivish Asënkodor, Metalsmith has created Enolrilem, a copper door!  He claims it as a family heirloom.	Kivish Asënkodor、鍛冶屋が銅の扉「Enolrilem」を作り上げた！彼はそれを家宝として主張した。
 Kivish Asënkodor has become a Blacksmith.	Kivish Asënkodorは鍛冶師になった。
 Spring has arrived!	春が来ました！

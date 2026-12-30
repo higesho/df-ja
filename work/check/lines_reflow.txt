@@ -1,0 +1,82 @@
+@issue0
+This building has
+been claimed by
+Momuz Kûbuklogem, Blacksmith.
+=====
+@issue0
+This building has
+been claimed by
+Momuz Kûbuklogem, Blacksmith.
+=====
+@issue1
+This building has been
+claimed by Momuz
+Kûbuklogem, Blacksmith.
+=====
+@issue1
+This building has been
+claimed by Momuz
+Kûbuklogem, Blacksmith.
+=====
+@issue2
+This building has been claimed by Momuz Kûbuklogem,
+Blacksmith.
+=====
+@issue2
+This building has been claimed by Momuz Kûbuklogem,
+Blacksmith.
+=====
+@issue3
+Momuz Kûbuklogem
+keeps muttering
+Misteshkad Duthtish Nunùr...
+=====
+@issue3
+Momuz Kûbuklogem
+keeps muttering
+Misteshkad Duthtish Nunùr...
+=====
+@issue4
+Momuz Kûbuklogem keeps
+muttering Misteshkad
+Duthtish Nunùr...
+=====
+@issue4
+Momuz Kûbuklogem keeps
+muttering Misteshkad
+Duthtish Nunùr...
+=====
+@issue5
+The Human Poet Atek
+Porebrarses has shared a few
+rumors.
+=====
+@issue5
+The Human Poet Atek
+Porebrarses has shared a few
+rumors.
+=====
+@issue6
+Kol Shorastkurik, expedition leader cancels Make
+cloth rope: Needs 1 unused plant cloth. x2
+=====
+@issue6
+Kol Shorastkurik, expedition leader cancels Make
+cloth rope: Needs 1 unused plant cloth. x2
+=====
+@issue7
+Make bed (5) has been completed.
+Make rock table (10) has been completed.
+=====
+@issue7
+Make bed (5) has been completed.
+Make rock table (10) has been completed.
+=====
+@issue8
+Box
+Bucket
+=====
+@issue8
+Box
+Bucket
+=====

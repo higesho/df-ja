@@ -26,6 +26,9 @@ wonder|unhappy|uneasy|thrilled|terrified|tenderness|sympathy|ashamed|shaken|serv
 resentful|repentant|remorseful|euphoric|pessimistic|enthusiastic|doubt|expectant|defeated|existential crisis|
 zealous|wrathful|worried""".replace("\n", "").split("|")
 
+# 辞書の訳が「〜を感じていた」につながらない語。patient は辞書では性格・医療の語
+NOUNS = {"patient": "忍耐", "embarrassed": "恥ずかしさ"}
+
 # 主語（英語、日本語、be 動詞の現在形・過去形）
 SUBJECTS = [
     ("He", "彼", "is", "was"),
@@ -55,7 +58,7 @@ def main():
     rows = []
     missing = []
     for emotion in EMOTIONS:
-        ja = terms.get(emotion.lower())
+        ja = NOUNS.get(emotion) or terms.get(emotion.lower())
         if not ja:
             missing.append(emotion)
             continue

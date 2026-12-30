@@ -89,6 +89,7 @@ EXTRA_ITEM_NOUNS = {
     "axe blade": "斧刃", "axe blades": "斧刃",
     "splint": "副木", "splints": "副木", "crutch": "松葉杖", "crutches": "松葉杖",
     "cast": "ギプス", "casts": "ギプス", "traction bench": "牽引台", "traction benches": "牽引台",
+    "crafts": "工芸品", "craft": "工芸品",
 }
 
 # 容れ物に入れる中身の種類（備蓄の分類。"Meat Barrel" / "Fish Barrel"）
@@ -96,6 +97,7 @@ CONTAINER_FOR = {
     "fish": "魚", "food": "食料", "drink": "飲み物", "plant": "植物", "refuse": "ごみ",
     "finished goods": "完成品", "furniture": "家具", "weapon": "武器", "armor": "鎧",
     "ammo": "弾", "coin": "硬貨", "stone": "石", "wood": "木材", "bar": "延べ棒",
+    "bar/block": "延べ棒/ブロック", "prepared food": "調理済み食品",
     "gem": "宝石", "animal": "動物", "corpse": "死体", "sheet": "紙", "cloth": "布",
 }
 
@@ -120,6 +122,7 @@ MATERIAL_SUFFIXES = {
     "paper": "紙", "slurry": "どろどろ", "dye": "染料", "sugar": "砂糖", "syrup": "シロップ",
     "wax": "蝋", "venom": "毒", "extract": "エキス", "tissue": "組織", "nail": "爪", "claw": "鉤爪",
     # 内臓（冒険者の食べ物 "wombat tripe"）
+    "skull": "頭蓋骨",
     "tripe": "胃袋", "liver": "レバー", "lungs": "肺", "lung": "肺", "heart": "心臓", "brain": "脳", "kidney": "腎臓",
     "parchment": "羊皮紙", "sweetbread": "胸腺", "intestines": "腸", "gizzard": "砂肝", "spleen": "脾臓", "pancreas": "膵臓", "eye": "目玉",
 }
@@ -128,6 +131,9 @@ MATERIAL_SUFFIXES = {
 TERRAIN_SUFFIXES = {
     "wall": "壁", "floor": "床", "ramp": "傾斜路", "pillar": "柱", "fortification": "防護壁",
     "up stair": "上り階段", "down stair": "下り階段", "up/down stair": "上下階段",
+    "block wall": "ブロックの壁", "block floor": "ブロックの床", "block ramp": "ブロックの傾斜路",
+    "block pillar": "ブロックの柱", "block fortification": "ブロックの防護壁",
+    "block up stair": "ブロックの上り階段", "block down stair": "ブロックの下り階段", "block up/down stair": "ブロックの上下階段",
     "boulder": "丸石", "pebbles": "小石", "cavern wall": "洞窟の壁", "cavern floor": "洞窟の床",
     # 木（"Pecan tree Sapling" / "Snow-covered Oak Branches"）
     "sapling": "の苗木", "shrub": "の低木", "stump": "の切り株", "trunk branch": "の幹枝",
@@ -136,7 +142,7 @@ TERRAIN_SUFFIXES = {
 
 # タイルの名前に付く形容詞（"Rough Microcline Wall" → 荒削りの微斜長石の壁）
 TERRAIN_ADJS = {
-    "rough": "荒削りの", "smooth": "滑らかな", "snow-covered": "雪に覆われた",
+    "rough": "荒削りの", "rough-hewn": "粗掘りの", "smooth": "滑らかな", "snow-covered": "雪に覆われた",
     "damp": "湿った", "dry": "乾いた", "muddy": "泥だらけの", "mossy": "苔むした",
     "furrowed": "畝の立った", "engraved": "彫刻された", "exposed": "露出した",
     "dead": "枯れた", "dense": "密生した", "sparse": "まばらな",
@@ -425,7 +431,7 @@ def main():
         return sorted(out)
 
     write_csv(lookups / "creatures.csv", H, [["CREATURE", en, tr] for en, tr in with_plain_plural(creatures)])
-    write_csv(lookups / "plants.csv", H, [["PLANT", en, strip_no(tr)] for en, tr in with_plain_plural(plants)])
+    write_csv(lookups / "plants.csv", H, [["PLANT", en, strip_no(tr.removesuffix("の株"))] for en, tr in with_plain_plural(plants)])
     # 注意: テーブルが自分自身を {:MATERIAL} で参照すると無限再帰になるので、参照は別テーブルへ
     mat_rows = [["MATERIAL", en, strip_no(tr)] for en, tr in materials]
     mat_rows += [["MATERIAL:SUFFIX", en, tr] for en, tr in sorted(MATERIAL_SUFFIXES.items())]
@@ -449,6 +455,7 @@ def main():
         # 工房の作業指示などで使う総称の材質（"Make rock door" の rock）
         "rock": "岩",
         # 建造物の材料（"Rock Block Wall" / "Wood Block Floor"）
+        "green glass": "緑ガラス", "clear glass": "透明ガラス", "crystal glass": "水晶ガラス",
         "rock block": "石ブロック", "wood block": "木ブロック", "glass block": "ガラスブロック",
         "green glass block": "緑ガラスブロック", "clear glass block": "透明ガラスブロック",
         "crystal glass block": "水晶ガラスブロック",
@@ -472,6 +479,8 @@ def main():
         ["ITEM", "{:CREATURE} {:MATERIAL:SUFFIX} {:ITEM:NOUN}", "{:CREATURE}の{:MATERIAL:SUFFIX}の{:ITEM:NOUN}"],
         # 調理した内臓（"prepared albatross intestines" → 調理済みのアホウドリの腸）
         ["ITEM", "prepared {:CREATURE} {:MATERIAL:SUFFIX}", "調理済みの{:CREATURE}の{:MATERIAL:SUFFIX}"],
+        # 調理した内臓を使った料理（"prepared mule spleen roast"）
+        ["ITEM", "prepared {:CREATURE} {:MATERIAL:SUFFIX} {:ITEM:NOUN}", "調理済みの{:CREATURE}の{:MATERIAL:SUFFIX}の{:ITEM:NOUN}"],
         ["ITEM", "chopped {:CREATURE} {:MATERIAL:SUFFIX}", "刻んだ{:CREATURE}の{:MATERIAL:SUFFIX}"],
         ["ITEM", "minced {:CREATURE} {:MATERIAL:SUFFIX}", "細切れの{:CREATURE}の{:MATERIAL:SUFFIX}"],
         # 腐った遺骸（"{Rotten creepy crawler Remains}"）
@@ -510,6 +519,12 @@ def main():
         ["GEM", "{:GEM:CUT} {:GEM:NAME}", "{:GEM:CUT}の{:GEM:NAME}"],
         ["GEM", "large {:GEM:CUT} {:GEM:NAME}", "大きな{:GEM:CUT}の{:GEM:NAME}"],
     ]
+    # カボションは宝石の名前が間に入る（"large oval sardonyx cabochon" / "round yellow jasper cabochons"）
+    for cut, cut_ja in (("oval ", "オーバル"), ("round ", "ラウンド"), ("cushion ", "クッション"), ("", "")):
+        for size, size_ja in (("", ""), ("large ", "大きな")):
+            for plural in ("cabochon", "cabochons"):
+                for stone in ("{:MATERIAL}", "{:GEM:NAME}"):
+                    gem_rows.append(["GEM", f"{size}{cut}{stone} {plural}", f"{size_ja}{cut_ja}カボションの{stone}"])
     write_csv(lookups / "gems.csv", H, gem_rows)
 
     # 地形の名前（"Red Sand Wall" → 赤砂の壁、"Dense hair grass" → 密生したヘアグラス）

@@ -1,9 +1,9 @@
 Make wooden crafts	木製の工芸品を作る
 Make glowing metal crafts	光る金属の工芸品を作る
 Make rock crafts	岩の工芸品を作る
-Make raw clear glass	透明ガラス原材料を作る
+Make raw clear glass	生のクリアのガラスを作る
 Make raw crystal glass	クリスタルガラス原材料を作る
-Make raw green glass	緑ガラス原材料を作る
+Make raw green glass	生の緑のガラスを作る
 Make pair of leather low boots	革のローブーツを一対作る
 Make pair of leather high boots	革のハイブーツを一対作る
 Forge pair of adamantine low boots	アダマンタインのローブーツを一対鍛造する
